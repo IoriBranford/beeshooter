@@ -42,7 +42,7 @@ function GamePhase.loadphase(startpoint)
     gui.gamescreen:setHidden(true)
     gui:pushMenu(gui.titlescreen.mainmenu)
 
-    GamePhase.resize(love.graphics.getWidth(), love.graphics.getHeight())
+    GamePhase.resize()
     Assets.get("music/Funkbuster.ogg")
     Assets.get(PauseSound)
 end
@@ -51,7 +51,8 @@ function GamePhase.restart()
     love.event.loadphase("BeeShooter.GamePhase")
 end
 
-function GamePhase.resize(screenwidth, screenheight)
+function GamePhase.resize()
+    local screenwidth, screenheight = love.graphics.getWidth(), love.graphics.getHeight()
     Canvas.init(Stage.CameraWidth, Stage.CameraHeight, screenwidth, screenheight)
     Wallpaper.reload()
     screenwidth, screenheight = Canvas.inverseTransformVector(screenwidth, screenheight)
