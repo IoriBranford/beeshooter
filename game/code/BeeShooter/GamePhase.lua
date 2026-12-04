@@ -231,11 +231,12 @@ function GamePhase.draw(fixedfrac)
     Wallpaper.draw()
     Canvas.drawOnCanvas(function()
         Stage.draw(fixedfrac)
-    end)
-    Canvas.drawCanvas()
-    Canvas.drawScaledToCanvas(function()
         gui:draw()
     end)
+    Canvas.drawCanvas()
+    -- Canvas.drawScaledToCanvas(function()
+    --     gui:draw()
+    -- end)
 end
 
 return GamePhase
