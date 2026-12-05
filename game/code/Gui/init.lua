@@ -91,7 +91,7 @@ function Gui:pushMenu(menu)
     end
     self.menustack[#self.menustack+1] = menu
     self:setActiveMenu(menu)
-    local initialbutton = menu.initialbutton
+    local initialbutton = not menu.cursorposition and menu.initialbutton
     if initialbutton then
         menu:selectButton(initialbutton)
     end
