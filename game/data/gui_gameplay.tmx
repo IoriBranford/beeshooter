@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="68" nextobjectid="554">
+<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="68" nextobjectid="557">
  <editorsettings>
   <export target="gui_gameplay.lua" format="lua"/>
  </editorsettings>
@@ -569,7 +569,7 @@ Linux</property>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">▶</text>
     </object>
    </objectgroup>
-   <group id="42" name="help" class="BeeShooter.Gui.HelpScreen" visible="0">
+   <group id="42" name="help" class="BeeShooter.Gui.HelpScreen">
     <objectgroup draworder="index" id="43" name="controls" class="BeeShooter.Gui.Menu">
      <properties>
       <property name="backaction" value="closeMenu"/>
@@ -607,7 +607,7 @@ Linux</property>
       <object id="290" name="instruction" x="8" y="152" width="240" height="48">
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Using the Xbox controller or keyboard:
 
-Move Jenny with the D-Pad, Left Stick, or arrow keys.</text>
+Move Jenny with the D-Pad, Left Stick, or movement keys (defaults to arrow keys).</text>
       </object>
       <object id="291" name="Move" type="BeeShooter.Gui.Button" x="8" y="16" width="240" height="8">
        <properties>
@@ -680,10 +680,10 @@ Move Jenny with the D-Pad, Left Stick, or arrow keys.</text>
      </objectgroup>
      <objectgroup draworder="index" id="46" name="shoot">
       <object id="297" name="instruction" x="8" y="152" width="240" height="48">
-       <properties>
-        <property name="action" value="endGame"/>
-       </properties>
-       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Press and hold the A button or Z key to fire Jenny's sting weapon at invading insects.</text>
+       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Press and hold FIRE to fire Jenny's sting weapon at invading insects.</text>
+      </object>
+      <object id="554" name="defaults" x="56" y="96" width="76" height="8">
+       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Defaults:</text>
       </object>
       <object id="300" gid="10" x="160" y="120" width="32" height="32"/>
       <object id="301" gid="12" x="152" y="96" width="32" height="32" rotation="270"/>
@@ -701,14 +701,14 @@ Move Jenny with the D-Pad, Left Stick, or arrow keys.</text>
       <object id="308" gid="40" x="152" y="56" width="32" height="32"/>
       <object id="309" gid="40" x="168" y="56" width="32" height="32"/>
       <object id="310" gid="103" x="64" y="112" width="16" height="16"/>
-      <object id="386" gid="88" x="112" y="112" width="16" height="16"/>
-      <object id="387" x="112" y="116" width="16" height="8">
+      <object id="386" gid="88" x="96" y="112" width="16" height="16"/>
+      <object id="387" x="96" y="116" width="16" height="8">
        <properties>
         <property name="action" value="endGame"/>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">Z</text>
       </object>
-      <object id="428" x="80" y="112" width="32" height="16">
+      <object id="428" x="72" y="112" width="32" height="16" visible="0">
        <properties>
         <property name="action" value="endGame"/>
        </properties>
@@ -720,10 +720,10 @@ Move Jenny with the D-Pad, Left Stick, or arrow keys.</text>
        <properties>
         <property name="action" value="endGame"/>
        </properties>
-       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Press the B button or X key to change the weapon type.</text>
+       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Press CHANGE WEAPON to change the weapon type.</text>
       </object>
       <object id="314" gid="10" x="160" y="88" width="32" height="32"/>
-      <object id="315" gid="10" x="208" y="88" width="32" height="32"/>
+      <object id="315" gid="17" x="208" y="88" width="32" height="32"/>
       <object id="316" gid="12" x="152" y="64" width="32" height="32" rotation="270"/>
       <object id="317" gid="12" x="208" y="64" width="32" height="32" rotation="270"/>
       <object id="318" gid="12" x="168" y="64" width="32" height="32" rotation="270"/>
@@ -734,33 +734,33 @@ Move Jenny with the D-Pad, Left Stick, or arrow keys.</text>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">→</text>
       </object>
-      <object id="321" name="↑" type="BeeShooter.Gui.Button" x="64" y="80" width="16" height="16">
+      <object id="321" name="↑" type="BeeShooter.Gui.Button" x="64" y="56" width="16" height="16">
        <properties>
         <property name="action" value="endGame"/>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">→</text>
       </object>
-      <object id="322" name="weaponA" type="Gui.Button" gid="1" x="48" y="88" width="16" height="16"/>
-      <object id="323" name="weaponB" type="Gui.Button" gid="2" x="96" y="88" width="16" height="16"/>
-      <object id="324" name="weaponcursor1" type="Gui.Cursor" gid="8" x="104" y="96" width="16" height="16">
+      <object id="322" name="weaponA" type="Gui.Button" gid="1" x="48" y="64" width="16" height="16"/>
+      <object id="323" name="weaponB" type="Gui.Button" gid="2" x="96" y="64" width="16" height="16"/>
+      <object id="324" name="weaponcursor1" type="Gui.Cursor" gid="8" x="104" y="72" width="16" height="16">
        <properties>
         <property name="offsetx" type="float" value="8"/>
         <property name="offsety" type="float" value="8"/>
        </properties>
       </object>
-      <object id="325" name="weaponcursor2" type="Gui.Cursor" gid="8" x="88" y="96" width="16" height="16" rotation="90">
+      <object id="325" name="weaponcursor2" type="Gui.Cursor" gid="8" x="88" y="72" width="16" height="16" rotation="90">
        <properties>
         <property name="offsetx" type="float" value="-8"/>
         <property name="offsety" type="float" value="8"/>
        </properties>
       </object>
-      <object id="326" name="weaponcursor3" type="Gui.Cursor" gid="8" x="88" y="80" width="16" height="16" rotation="180">
+      <object id="326" name="weaponcursor3" type="Gui.Cursor" gid="8" x="88" y="56" width="16" height="16" rotation="180">
        <properties>
         <property name="offsetx" type="float" value="-8"/>
         <property name="offsety" type="float" value="-8"/>
        </properties>
       </object>
-      <object id="327" name="weaponcursor4" type="Gui.Cursor" gid="8" x="104" y="80" width="16" height="16" rotation="270">
+      <object id="327" name="weaponcursor4" type="Gui.Cursor" gid="8" x="104" y="56" width="16" height="16" rotation="270">
        <properties>
         <property name="offsetx" type="float" value="8"/>
         <property name="offsety" type="float" value="-8"/>
@@ -772,24 +772,27 @@ Move Jenny with the D-Pad, Left Stick, or arrow keys.</text>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">CHANGING WEAPON</text>
       </object>
-      <object id="389" gid="102" x="40" y="112" width="16" height="16"/>
-      <object id="390" gid="88" x="88" y="112" width="16" height="16"/>
-      <object id="391" x="88" y="116" width="16" height="8">
+      <object id="389" gid="102" x="48" y="112" width="16" height="16"/>
+      <object id="390" gid="88" x="80" y="112" width="16" height="16"/>
+      <object id="391" x="80" y="116" width="16" height="8">
        <properties>
         <property name="action" value="endGame"/>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">X</text>
       </object>
-      <object id="429" x="56" y="112" width="32" height="16">
+      <object id="429" x="56" y="112" width="32" height="16" visible="0">
        <properties>
         <property name="action" value="endGame"/>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">or</text>
       </object>
+      <object id="555" name="defaults" x="40" y="96" width="76" height="8">
+       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Defaults:</text>
+      </object>
      </objectgroup>
      <objectgroup draworder="index" id="54" name="changespeed">
       <object id="399" name="instruction" x="8" y="152" width="240" height="48">
-       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Press the X button or C key to switch between slow and fast movement speed.</text>
+       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Press SPEED to switch between slow and fast movement speed.</text>
       </object>
       <object id="400" gid="10" x="144" y="64" width="32" height="32"/>
       <object id="401" gid="10" x="144" y="120" width="32" height="32"/>
@@ -811,19 +814,22 @@ Move Jenny with the D-Pad, Left Stick, or arrow keys.</text>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">CHANGING SPEED</text>
       </object>
-      <object id="416" gid="104" x="32" y="80" width="16" height="16"/>
-      <object id="417" gid="88" x="80" y="80" width="16" height="16"/>
-      <object id="418" x="80" y="84" width="16" height="8">
+      <object id="416" gid="104" x="40" y="96" width="16" height="16"/>
+      <object id="417" gid="88" x="72" y="96" width="16" height="16"/>
+      <object id="418" x="72" y="100" width="16" height="8">
        <properties>
         <property name="action" value="endGame"/>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">C</text>
       </object>
-      <object id="430" x="48" y="80" width="32" height="16">
+      <object id="430" x="48" y="80" width="32" height="16" visible="0">
        <properties>
         <property name="action" value="endGame"/>
        </properties>
        <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">or</text>
+      </object>
+      <object id="556" name="defaults" x="28" y="80" width="76" height="8">
+       <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Defaults:</text>
       </object>
      </objectgroup>
      <objectgroup id="48" name="powerup">
