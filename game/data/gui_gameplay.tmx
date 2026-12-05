@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="68" nextobjectid="551">
+<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="68" nextobjectid="554">
  <editorsettings>
   <export target="gui_gameplay.lua" format="lua"/>
  </editorsettings>
@@ -117,10 +117,10 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">▶</text>
     </object>
-    <object id="527" name="Sound Volume" x="48" y="152" width="120" height="8">
+    <object id="527" name="Sound Volume" x="24" y="152" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Sound volume</text>
     </object>
-    <object id="528" name="soundvolume" type="Gui.Slider" x="176" y="152" width="32" height="8">
+    <object id="528" name="soundvolume" type="Gui.Slider" x="168" y="152" width="64" height="8">
      <properties>
       <property name="configkey" value="soundvolume"/>
       <property name="increment" type="float" value="0.125"/>
@@ -130,7 +130,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">50</text>
     </object>
-    <object id="529" name="musicvolume" type="Gui.Slider" x="176" y="136" width="32" height="8">
+    <object id="529" name="musicvolume" type="Gui.Slider" x="168" y="136" width="64" height="8">
      <properties>
       <property name="configkey" value="musicvolume"/>
       <property name="increment" type="float" value="0.125"/>
@@ -140,10 +140,10 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">50</text>
     </object>
-    <object id="530" name="Music Volume" x="48" y="136" width="120" height="8">
+    <object id="530" name="Music Volume" x="24" y="136" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Music volume</text>
     </object>
-    <object id="536" name="Fullscreen" x="48" y="40" width="120" height="8">
+    <object id="536" name="Fullscreen" x="24" y="40" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -151,7 +151,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Fullscreen</text>
     </object>
-    <object id="537" name="Screen" x="48" y="56" width="120" height="8">
+    <object id="537" name="Screen" x="24" y="56" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -159,7 +159,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Which screen</text>
     </object>
-    <object id="538" name="fullscreen" type="Gui.Slider" x="176" y="40" width="32" height="8">
+    <object id="538" name="fullscreen" type="Gui.Slider" x="168" y="40" width="64" height="8">
      <properties>
       <property name="configkey" value="fullscreen"/>
       <property name="platforms">Windows
@@ -168,7 +168,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">ON</text>
     </object>
-    <object id="539" name="fullscreendevice" type="Gui.Slider" x="176" y="56" width="32" height="8">
+    <object id="539" name="fullscreendevice" type="Gui.Slider" x="168" y="56" width="64" height="8">
      <properties>
       <property name="configkey" value="fullscreendevice"/>
       <property name="increment" type="float" value="1"/>
@@ -182,7 +182,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">1</text>
     </object>
-    <object id="540" name="Vsync" x="48" y="72" width="120" height="8">
+    <object id="540" name="Vsync" x="24" y="72" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -190,7 +190,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Vsync</text>
     </object>
-    <object id="548" name="Smooth Move" x="48" y="88" width="120" height="8">
+    <object id="548" name="Smooth Move" x="24" y="88" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -198,7 +198,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Smooth move</text>
     </object>
-    <object id="542" name="vsync" type="Gui.Slider" x="176" y="72" width="32" height="8">
+    <object id="542" name="vsync" type="Gui.Slider" x="168" y="72" width="64" height="8">
      <properties>
       <property name="configkey" value="vsync"/>
       <property name="platforms">Windows
@@ -207,7 +207,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">ON</text>
     </object>
-    <object id="543" name="variableupdate" type="Gui.Slider" x="176" y="88" width="32" height="8">
+    <object id="543" name="variableupdate" type="Gui.Slider" x="168" y="88" width="64" height="8">
      <properties>
       <property name="configkey" value="variableupdate"/>
       <property name="platforms">Windows
@@ -216,25 +216,25 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">ON</text>
     </object>
-    <object id="544" name="Integer Scale" x="48" y="104" width="120" height="8">
+    <object id="544" name="Integer Scale" x="24" y="104" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Integer scale</text>
     </object>
-    <object id="545" name="Soft Scale" x="48" y="120" width="120" height="8">
+    <object id="545" name="Soft Scale" x="24" y="120" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Soft scale</text>
     </object>
-    <object id="546" name="canvasscaleint" type="Gui.Slider" x="176" y="104" width="32" height="8">
+    <object id="546" name="canvasscaleint" type="Gui.Slider" x="168" y="104" width="64" height="8">
      <properties>
       <property name="configkey" value="canvasscaleint"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">${canvasscaleint}</text>
     </object>
-    <object id="547" name="canvasscalesoft" type="Gui.Slider" x="176" y="120" width="32" height="8">
+    <object id="547" name="canvasscalesoft" type="Gui.Slider" x="168" y="120" width="64" height="8">
      <properties>
       <property name="configkey" value="canvasscalesoft"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">${canvasscalesoft}</text>
     </object>
-    <object id="549" name="Smooth Move" x="48" y="168" width="120" height="8">
+    <object id="549" name="Smooth Move" x="24" y="168" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -242,7 +242,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Show FPS &amp; mem</text>
     </object>
-    <object id="550" name="drawstats" type="Gui.Slider" x="176" y="168" width="32" height="8">
+    <object id="550" name="drawstats" type="Gui.Slider" x="168" y="168" width="64" height="8">
      <properties>
       <property name="configkey" value="drawstats"/>
       <property name="platforms">Windows
@@ -250,6 +250,34 @@ OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">ON</text>
+    </object>
+    <object id="552" name="Blood color" x="24" y="24" width="128" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Effect color</text>
+    </object>
+    <object id="553" name="bloodcolor" type="Gui.Slider" x="168" y="24" width="64" height="8">
+     <properties>
+      <property name="configkey" value="bloodcolor"/>
+      <property name="max" type="float" value="7"/>
+      <property name="min" type="float" value="1"/>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+      <property name="valuestrings" type="list">
+       <item value="Red"/>
+       <item value="Green"/>
+       <item value="Blue"/>
+       <item value="Cyan"/>
+       <item value="Magenta"/>
+       <item value="White"/>
+       <item value="Black"/>
+      </property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">Red</text>
     </object>
    </objectgroup>
    <objectgroup id="41" name="highscores" class="BeeShooter.Gui.HighScoreMenu" visible="0">
