@@ -13,7 +13,16 @@ function Canvas.init(width, height, screenwidth, screenheight)
     if love.graphics.getCanvasFormats().stencil8 then
         canvases.depthstencil = love.graphics.newCanvas(width, height, { format = "stencil8" })
     end
+    Canvas.updateTransform(screenwidth, screenheight)
+    Canvas.setFiltered(Config.canvasscalesoft)
+end
 
+function Canvas.setFiltered(filtered)
+    local filter = filtered and "linear" or "nearest"
+    maincanvas:setFilter(filter, filter)
+end
+
+function Canvas.updateTransform(screenwidth, screenheight)
     local ghw = screenwidth / 2
     local ghh = screenheight / 2
     local chw = maincanvas:getWidth() / 2
@@ -30,9 +39,6 @@ function Canvas.init(width, height, screenwidth, screenheight)
     if Config.canvasscaleint then
         canvasscale = math.floor(canvasscale)
     end
-
-    local filter = Config.canvasscalesoft and "linear" or "nearest"
-    maincanvas:setFilter(filter, filter)
 
     rotscale = love.math.newTransform()
     rotscale:rotate(rotation)
