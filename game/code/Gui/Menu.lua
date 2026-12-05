@@ -20,8 +20,10 @@ function Menu:init()
         if platforms == "all" or platforms:find(platform) then
             if object.iscursor then
                 cursors[#cursors+1] = object
+                object.menu = self
             elseif object.ismenuitem then
                 menuitems[#menuitems + 1] = object
+                object.menu = self
             end
         else
             object:setHidden(true)
@@ -157,6 +159,7 @@ end
 function Menu:changeSelectedSlider(dir)
     local slider = self.menuitems[self.cursorposition]
     if slider and slider.changeValue then
+        ---@cast slider Slider
         slider:changeValue(dir)
     end
 end
