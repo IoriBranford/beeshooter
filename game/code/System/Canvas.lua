@@ -1,4 +1,5 @@
 local Config = require "System.Config"
+local Window = require "System.Window"
 local Canvas = {}
 
 local maincanvas
@@ -29,7 +30,7 @@ function Canvas.updateTransform(screenwidth, screenheight)
     local chh = maincanvas:getHeight() / 2
 
     local rotation = math.rad(Config.rotation)
-    local portraitrotation = Config.isPortraitRotation()
+    local portraitrotation = Window.isPortraitRotation()
     if portraitrotation then
         canvasscale = math.min(ghh / chw, ghw / chh)
     else

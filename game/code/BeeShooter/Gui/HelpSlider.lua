@@ -14,9 +14,15 @@ function HelpSlider:initPages()
     end
 end
 
-function HelpSlider:valuechangeaction()
+function HelpSlider:valuesetaction()
     self.helpscreen:setPage(self.value)
 end
+
+function HelpSlider:setConfigValue(value)
+    self:setValue(value)
+end
+
+function HelpSlider:loadConfigValue() end
 
 HelpSlider.closeMenu = GameButton.closeMenu
 

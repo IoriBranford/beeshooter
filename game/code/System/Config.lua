@@ -1,18 +1,38 @@
----@class Config
+---@class Config:BaseConfig
 local Config = {}
 local pl_pretty = require "pl.pretty"
 local Platform  = require "System.Platform"
+local Window               = require "System.Window"
 
 local filename = "config.lua"
 
 local config
+local defaultconfig
 
-function Config.reset(defaultconfig)
+local function fill(t1, t2)
+	for k,v2 in pairs(t2) do
+		local v1 = t1[k]
+		if type(v2) == "table" then
+			if type(v1) ~= "table" then
+				v1 = {}
+				t1[k] = v1
+			end
+			fill(v1, v2)
+		else
+			t1[k] = v2
+		end
+	end
+end
+
+function Config.reset()
+	---@class BaseConfig
+	---@field [string] number|boolean|string|table
 	config = {
         debug = false,
         fullscreen = false,
 		maximize = true,
-        exclusive = false,
+        fullscreenexclusive = false,
+        fullscreendevice = 1,
         vsync = false,
         usedpiscale = false,
         canvasscaleint = true,
@@ -25,21 +45,62 @@ function Config.reset(defaultconfig)
 		variableupdate = false
 	}
 	if defaultconfig then
-		for k,v in pairs(defaultconfig) do
-			config[k] = v
-		end
+		fill(config, defaultconfig)
 	end
 end
 Config.reset()
 
-function Config.load(defaultconfig)
-	Config.reset(defaultconfig)
+function Config.clamp(key, min, max)
+	local value = config[key]
+	if type(value) == "number" then
+		config[key] = math.max(min, math.min(value, max))
+	end
+end
+
+function Config.load(defaultcfg)
+	defaultconfig = defaultcfg
+	Config.reset()
 	if love.filesystem.getInfo(filename) then
 		local fileconfig = love.filesystem.load(filename)()
-		for k,v in pairs(fileconfig) do
-			Config[k] = v
+		local fileversion = fileconfig._version
+		if fileconfig._version and fileversion == defaultconfig._version then
+			fill(Config, fileconfig)
+		else
+			local oldfilename = filename.."."..fileversion
+			if Platform.supports("saveconfig") then
+				local configtext = "return "..pl_pretty.write(fileconfig)
+				love.filesystem.write(oldfilename, configtext)
+			end
 		end
 	end
+	Config.clamp("fullscreendevice", 1, love.window.getDisplayCount())
+end
+
+function Config.getDefault(key)
+	return defaultconfig and defaultconfig[key]
+end
+
+function Config.parseArgs(args)
+	if args.exclusive then
+    	Config.fullscreenexclusive = true
+	end
+	if args.borderless then
+    	Config.fullscreenexclusive = false
+	end
+	if args.display then
+	    Config.fullscreendevice = math.floor(args.display)
+		Config.clamp("fullscreendevice", 1, love.window.getDisplayCount())
+	end
+    if args.rotation ~= -1 then
+        Config.rotation = args.rotation
+    end
+    if args.fullscreen then
+        Config.fullscreen = true
+    elseif args.windowed then
+        Config.fullscreen = false
+    end
+
+    Config.drawstats = args.drawstats
 end
 
 function Config.save()
@@ -50,68 +111,56 @@ function Config.save()
 	love.filesystem.write(filename, configtext)
 end
 
-function Config.isPortraitRotation()
-	local rotation = math.rad(Config.rotation)
-	return math.abs(math.sin(rotation)) > math.sqrt(2)/2
-end
+local apply = {
+	fullscreen = function (fs)
+		love.window.setFullscreen(fs,
+			Config.fullscreenexclusive and "exclusive"
+				or "desktop")
+	end,
+	fullscreendevice = Window.setMonitor,
+	fullscreenexclusive = function (exclusive)
+		love.window.setFullscreen(Config.fullscreen,
+			exclusive and "exclusive" or "desktop")
+	end,
+	vsync = function(v)
+		love.window.setVSync(v and 1 or 0)
+	end,
+	rotation = function()
+    	local _,_, flags = love.window.getMode()
+		local neww, newh = Window.calcDisplaySize(flags.minwidth, flags.minheight)
+		Window.resize(neww, newh)
+	end,
+	musicvolume = function(volume)
+		local Audio                = require "System.Audio"
+		Audio.setMusicVolume(volume)
+	end,
+	canvasscaleint = function(enabled)
+		local Canvas               = require "System.Canvas"
+		Canvas.updateTransform(love.graphics.getDimensions())
+	end,
+	canvasscalesoft = function(enabled)
+		local Canvas               = require "System.Canvas"
+		Canvas.setFiltered(enabled)
+	end,
+}
 
-function Config.isPortraitDimensions()
-	local w, h, flags = love.window.getMode()
-	return w < h
-end
-
-function Config.isVertical()
-    local portraitrotation = Config.isPortraitRotation()
-    local portraitdimensions = Config.isPortraitDimensions()
-    return portraitrotation and not portraitdimensions
-    	or portraitdimensions and not portraitrotation
-end
-
-function Config.applyDisplayMode(basew, baseh, winmaxscale)
-	local w, h, flags = love.window.getMode()
-	local modes = love.window.getFullscreenModes()
-	local exclusive = Config.exclusive
-	local fullscreen = Config.fullscreen
-	if Config.isPortraitRotation() then
-		basew, baseh = baseh, basew
+function Config.apply(key)
+	if apply[key] then
+		local value = config[key]
+		local newvalue = apply[key](value)
+		config[key] = newvalue ~= nil and newvalue or value
 	end
-	local bestmode
-	local maxscale = winmaxscale or 1
+end
 
-	if fullscreen and exclusive then
-		for i = 1, #modes do
-			local mode = modes[i]
-			if not bestmode
-			or bestmode.width > mode.width
-			or bestmode.height > mode.height
-			then
-				if mode.height >= baseh and mode.width >= basew then
-					bestmode = mode
-				end
-			end
-		end
-		if bestmode then
-			maxscale = math.min(bestmode.width/basew, bestmode.height/baseh)
-		end
-	elseif config.maximize then
-		local deskwidth, deskheight = love.window.getDesktopDimensions()
-		maxscale = math.min(deskwidth/basew, deskheight/baseh)
+function Config.setApply(key, action)
+	apply[key] = action
+	return config[key]
+end
+
+function Config.applyAll()
+	for k in pairs(config) do
+		Config.apply(k)
 	end
-	maxscale = math.floor(maxscale)
-	w = basew*maxscale
-	h = baseh*maxscale
-
-	flags.fullscreen = fullscreen
-	flags.fullscreentype = exclusive and "exclusive" or "desktop"
-	flags.usedpiscale = Config.usedpiscale
-	flags.vsync = Config.vsync
-	flags.resizable = Config.resizable
-	flags.x = nil
-	flags.y = nil
-	love.window.setMode(w, h, flags)
-	w, h, flags = love.window.getMode()
-	local refreshrate = flags.refreshrate or 0
-	Config.variableupdate = refreshrate == 0 or refreshrate % 15 ~= 0
 end
 
 setmetatable(Config, {

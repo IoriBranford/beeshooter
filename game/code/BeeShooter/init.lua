@@ -4,6 +4,7 @@ local Wallpaper             = require "System.Wallpaper"
 local Stage                 = require "BeeShooter.Stage"
 local Platform              = require "System.Platform"
 local HighScores            = require "BeeShooter.HighScores"
+local Window                = require "System.Window"
 
 local firstphase = "BeeShooter.GamePhase"
 local firstmap = "data/stage_caravan.lua"
@@ -19,18 +20,10 @@ function love.load(args)
         end
     end
 
+    Config.parseArgs(args)
     Config.drawbodies = args.drawbodies
-    Config.drawstats = args.drawstats
-    Config.exclusive = args.exclusive
-    if args.rotation ~= -1 then
-        Config.rotation = args.rotation
-    end
-    if args.fullscreen then
-        Config.fullscreen = true
-    elseif args.windowed then
-        Config.fullscreen = false
-    end
-    Config.applyDisplayMode(Stage.CameraWidth, Stage.CameraHeight, 3)
+
+    Window.init(Stage.CameraWidth, Stage.CameraHeight)
     love.window.setTitle(love.filesystem.getIdentity())
     local iconfile = "appicon/appicon.png"
     if love.filesystem.getInfo(iconfile) then
@@ -61,7 +54,7 @@ return {
         --stage (optional string)               Name of stage to start
         --test (optional string)                Name of test to start
     defaultconfig = Platform.overrideConfig {
-        _version = 1,
+        _version = 2,
         drawbodies = false,
 
         key_left = "left",

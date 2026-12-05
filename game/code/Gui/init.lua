@@ -82,6 +82,7 @@ function Gui:setActiveMenu(menu)
     self.activemenu = menu
 end
 
+---@param menu Menu
 function Gui:pushMenu(menu)
     if not menu then
         return
@@ -95,6 +96,7 @@ function Gui:pushMenu(menu)
     if initialbutton then
         menu:selectButton(initialbutton)
     end
+    menu:loadConfigValues()
 end
 
 function Gui:popMenu()
