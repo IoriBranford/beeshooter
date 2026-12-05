@@ -2,3 +2,5 @@ type,script,nextcoroutines
 AntBigCorpse,BeeShooter.Character.EnemyShip,Idler
 HoneyPotOpen,BeeShooter.Character.EnemyShip,Idler
 Decal,BeeShooter.Character.EnemyShip,Decal
+KillSmall,BeeShooter.Character.EnemyShip,setToConfigColor
+KillMedium,BeeShooter.Character.EnemyShip,setToConfigColor

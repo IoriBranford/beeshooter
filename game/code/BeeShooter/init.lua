@@ -56,6 +56,7 @@ return {
     defaultconfig = Platform.overrideConfig {
         _version = 2,
         drawbodies = false,
+        bloodcolor = "Red",
 
         key_left = "left",
         key_right = "right",

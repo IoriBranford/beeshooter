@@ -8,6 +8,8 @@ local PlayerShip    = require "BeeShooter.Character.PlayerShip"
 local Database      = require "Data.Database"
 local Sprite        = require "Component.Sprite"
 local Character = require "BeeShooter.Character"
+local Config    = require "System.Config"
+local Color     = require "Data.Color"
 ---@class EnemyShip:Character
 local EnemyShip = class(Character)
 
@@ -149,13 +151,32 @@ function EnemyShip:PathPoint_SetSpeedFast()
     self.speed = self.fastspeed or 2
 end
 
+local RandomColors = {
+    0xffff0000, -- Red
+    0xff00ff00, -- Green
+    0xff0000ff, -- Blue
+    0xff00ffff, -- Cyan
+    0xffff00ff, -- Magenta
+    0xffffff00, -- Yellow
+}
+
+function EnemyShip:setToConfigColor()
+    local color = Config.bloodcolor
+    if color == "Random" then
+        color = RandomColors[love.math.random(#RandomColors)]
+    else
+        local r, g, b = Color.unpack(Color[color] or 0xFFFF0000)
+        self.sprite.red = r + (love.math.random() - .5) / 64
+        self.sprite.green = g + (love.math.random() - .5) / 64
+        self.sprite.blue = b + (love.math.random() - .5) / 64
+    end
+end
+
 function EnemyShip:Decal()
     self.x = self.x + love.math.random(-3, 3)
     self.y = self.y + love.math.random(-3, 3)
     self.sprite:randomizeTile()
-    self.sprite.red = self.sprite.red + (love.math.random() - .5) / 64
-    self.sprite.green = self.sprite.green + (love.math.random() - .5) / 64
-    self.sprite.blue = self.sprite.blue + (love.math.random() - .5) / 64
+    self:setToConfigColor()
     self:Idler()
 end
 
