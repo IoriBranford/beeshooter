@@ -28,12 +28,12 @@ function GuiObject:init()
     self.x0, self.y0 = self.x, self.y
 end
 
-function GuiObject:doAction(action)
+function GuiObject:doAction(action, ...)
     if type(action) ~= "function" then
         action = self[action]
     end
     if type(action) == "function" then
-        action(self)
+        action(self, ...)
     end
 end
 
