@@ -142,7 +142,11 @@ end
 local function resolveObjectProperties(properties, mapobjects)
     for k,v in pairs(properties) do
         if type(v) == "table" then
-            properties[k] = mapobjects[v.id]
+            if v.id then
+                properties[k] = mapobjects[v.id]
+            else
+                resolveObjectProperties(v, mapobjects)
+            end
         end
     end
 end
