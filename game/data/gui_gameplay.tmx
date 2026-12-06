@@ -117,7 +117,7 @@ Linux</property>
     <object id="558" name="opencontrolsbutton" type="BeeShooter.Gui.Button" x="168" y="24" width="64" height="16">
      <properties>
       <property name="action" value="openMenu"/>
-      <property name="guipath" value=""/>
+      <property name="guipath" value="titlescreen.controlsmenu"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">Press FIRE</text>
     </object>
@@ -338,24 +338,27 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">FIRE</text>
     </object>
-    <object id="570" name="key_right" x="136" y="40" width="96" height="8">
+    <object id="570" name="key_right" type="Gui.InputSetter" x="136" y="40" width="96" height="8">
      <properties>
+      <property name="configkey" value="key_right"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">RIGHT</text>
     </object>
-    <object id="575" name="key_fire" x="136" y="72" width="96" height="8">
+    <object id="575" name="key_fire" type="Gui.InputSetter" x="136" y="72" width="96" height="8">
      <properties>
+      <property name="configkey" value="key_fire"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Z</text>
     </object>
-    <object id="582" name="joy_fire" x="136" y="128" width="96" height="8">
+    <object id="582" name="joy_fire" type="Gui.InputSetter" x="136" y="128" width="96" height="8">
      <properties>
+      <property name="configkey" value="joy_fire"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
@@ -386,24 +389,27 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">CHANGE WEAPON</text>
     </object>
-    <object id="569" name="key_up" x="136" y="48" width="96" height="8">
+    <object id="569" name="key_up" type="Gui.InputSetter" x="136" y="48" width="96" height="8">
      <properties>
+      <property name="configkey" value="key_up"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">UP</text>
     </object>
-    <object id="573" name="key_changeweapon" x="136" y="80" width="96" height="8">
+    <object id="573" name="key_changeweapon" type="Gui.InputSetter" x="136" y="80" width="96" height="8">
      <properties>
+      <property name="configkey" value="key_changeweapon"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">X</text>
     </object>
-    <object id="580" name="joy_changeweapon" x="136" y="136" width="96" height="8">
+    <object id="580" name="joy_changeweapon" type="Gui.InputSetter" x="136" y="136" width="96" height="8">
      <properties>
+      <property name="configkey" value="joy_changeweapon"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
@@ -434,31 +440,34 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">SPEED</text>
     </object>
-    <object id="568" name="key_down" x="136" y="56" width="96" height="8">
+    <object id="568" name="key_down" type="Gui.InputSetter" x="136" y="56" width="96" height="8">
      <properties>
+      <property name="configkey" value="key_down"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">DOWN</text>
     </object>
-    <object id="571" name="key_changespeed" x="136" y="88" width="96" height="8">
+    <object id="571" name="key_changespeed" type="Gui.InputSetter" x="136" y="88" width="96" height="8">
      <properties>
+      <property name="configkey" value="key_changespeed"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">C</text>
     </object>
-    <object id="578" name="joy_speed" x="136" y="144" width="96" height="8">
+    <object id="578" name="joy_speed" type="Gui.InputSetter" x="136" y="144" width="96" height="8">
      <properties>
+      <property name="configkey" value="joy_changespeed"/>
       <property name="platforms">Windows
 OS X
 Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">X</text>
     </object>
-    <object id="561" name="key_left" x="136" y="32" width="96" height="8">
+    <object id="561" name="key_left" type="Gui.InputSetter" x="136" y="32" width="96" height="8">
      <properties>
       <property name="configkey" value="key_left"/>
       <property name="platforms">Windows
@@ -467,7 +476,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">LEFT</text>
     </object>
-    <object id="565" name="key_left" x="136" y="32" width="96" height="8">
+    <object id="565" name="key_left" type="Gui.InputSetter" x="136" y="32" width="96" height="8">
      <properties>
       <property name="configkey" value="key_left"/>
       <property name="platforms">Windows

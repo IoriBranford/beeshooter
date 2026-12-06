@@ -1802,7 +1802,7 @@ return {
                   halign = "center",
                   properties = {
                     ["action"] = "openMenu",
-                    ["guipath"] = ""
+                    ["guipath"] = "titlescreen.controlsmenu"
                   }
                 },
                 {
@@ -2442,7 +2442,7 @@ return {
                 {
                   id = 570,
                   name = "key_right",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 40,
@@ -2457,13 +2457,14 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "key_right",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
                 {
                   id = 575,
                   name = "key_fire",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 72,
@@ -2478,13 +2479,14 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "key_fire",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
                 {
                   id = 582,
                   name = "joy_fire",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 128,
@@ -2499,6 +2501,7 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "joy_fire",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
@@ -2571,7 +2574,7 @@ return {
                 {
                   id = 569,
                   name = "key_up",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 48,
@@ -2586,13 +2589,14 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "key_up",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
                 {
                   id = 573,
                   name = "key_changeweapon",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 80,
@@ -2607,13 +2611,14 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "key_changeweapon",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
                 {
                   id = 580,
                   name = "joy_changeweapon",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 136,
@@ -2628,6 +2633,7 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "joy_changeweapon",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
@@ -2700,7 +2706,7 @@ return {
                 {
                   id = 568,
                   name = "key_down",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 56,
@@ -2715,13 +2721,14 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "key_down",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
                 {
                   id = 571,
                   name = "key_changespeed",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 88,
@@ -2736,13 +2743,14 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "key_changespeed",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
                 {
                   id = 578,
                   name = "joy_speed",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 144,
@@ -2757,13 +2765,14 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["configkey"] = "joy_changespeed",
                     ["platforms"] = "Windows\nOS X\nLinux"
                   }
                 },
                 {
                   id = 561,
                   name = "key_left",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 32,
@@ -2785,7 +2794,7 @@ return {
                 {
                   id = 565,
                   name = "key_left",
-                  type = "",
+                  type = "Gui.InputSetter",
                   shape = "text",
                   x = 136,
                   y = 32,
