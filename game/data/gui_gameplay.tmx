@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="68" nextobjectid="557">
+<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="69" nextobjectid="589">
  <editorsettings>
   <export target="gui_gameplay.lua" format="lua"/>
  </editorsettings>
@@ -87,7 +87,7 @@ Linux</property>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">▶</text>
     </object>
    </objectgroup>
-   <objectgroup id="67" name="optionmenu" class="BeeShooter.Gui.Menu">
+   <objectgroup id="67" name="optionmenu" class="BeeShooter.Gui.Menu" visible="0">
     <properties>
      <property name="backaction" value="closeMenu"/>
      <property name="closeaction" value="saveOptions"/>
@@ -99,28 +99,38 @@ Linux</property>
       <property name="color" type="color" value="#e0000000"/>
      </properties>
     </object>
-    <object id="525" name="Close" type="BeeShooter.Gui.Button" x="96" y="200" width="64" height="8">
+    <object id="525" name="Close" type="BeeShooter.Gui.Button" x="96" y="208" width="64" height="8">
      <properties>
       <property name="action" value="closeMenu"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Back</text>
     </object>
-    <object id="535" name="Close" type="BeeShooter.Gui.Button" x="96" y="184" width="96" height="8">
+    <object id="535" name="Reset" type="Gui.Button" x="96" y="192" width="96" height="8">
      <properties>
-      <property name="action" value="closeMenu"/>
+      <property name="action" value="resetConfig"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Reset</text>
     </object>
-    <object id="526" name="cursor" type="Gui.Cursor" x="80" y="200" width="8" height="8">
+    <object id="557" name="Set controls" x="32" y="24" width="96" height="8">
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Controls</text>
+    </object>
+    <object id="558" name="opencontrolsbutton" type="BeeShooter.Gui.Button" x="168" y="24" width="64" height="16">
+     <properties>
+      <property name="action" value="openMenu"/>
+      <property name="guipath" value=""/>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">Press FIRE</text>
+    </object>
+    <object id="526" name="cursor" type="Gui.Cursor" x="80" y="208" width="8" height="8">
      <properties>
       <property name="offsetx" type="float" value="-16"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">▶</text>
     </object>
-    <object id="527" name="Sound Volume" x="24" y="152" width="128" height="8">
+    <object id="527" name="Sound Volume" x="32" y="136" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Sound volume</text>
     </object>
-    <object id="528" name="soundvolume" type="Gui.Slider" x="168" y="152" width="64" height="8">
+    <object id="528" name="soundvolume" type="Gui.Slider" x="168" y="136" width="64" height="8">
      <properties>
       <property name="configkey" value="soundvolume"/>
       <property name="increment" type="float" value="0.125"/>
@@ -130,7 +140,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">50</text>
     </object>
-    <object id="529" name="musicvolume" type="Gui.Slider" x="168" y="136" width="64" height="8">
+    <object id="529" name="musicvolume" type="Gui.Slider" x="168" y="128" width="64" height="8">
      <properties>
       <property name="configkey" value="musicvolume"/>
       <property name="increment" type="float" value="0.125"/>
@@ -140,10 +150,10 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">50</text>
     </object>
-    <object id="530" name="Music Volume" x="24" y="136" width="128" height="8">
+    <object id="530" name="Music Volume" x="32" y="128" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Music volume</text>
     </object>
-    <object id="536" name="Fullscreen" x="24" y="40" width="128" height="8">
+    <object id="536" name="Fullscreen" x="32" y="64" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -151,7 +161,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Fullscreen</text>
     </object>
-    <object id="537" name="Screen" x="24" y="56" width="128" height="8">
+    <object id="537" name="Screen" x="32" y="72" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -159,7 +169,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Which screen</text>
     </object>
-    <object id="538" name="fullscreen" type="Gui.Slider" x="168" y="40" width="64" height="8">
+    <object id="538" name="fullscreen" type="Gui.Slider" x="168" y="64" width="64" height="8">
      <properties>
       <property name="configkey" value="fullscreen"/>
       <property name="platforms">Windows
@@ -168,7 +178,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">ON</text>
     </object>
-    <object id="539" name="fullscreendevice" type="Gui.Slider" x="168" y="56" width="64" height="8">
+    <object id="539" name="fullscreendevice" type="Gui.Slider" x="168" y="72" width="64" height="8">
      <properties>
       <property name="configkey" value="fullscreendevice"/>
       <property name="increment" type="float" value="1"/>
@@ -182,7 +192,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">1</text>
     </object>
-    <object id="540" name="Vsync" x="24" y="72" width="128" height="8">
+    <object id="540" name="Vsync" x="32" y="80" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -190,7 +200,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Vsync</text>
     </object>
-    <object id="548" name="Smooth Move" x="24" y="88" width="128" height="8">
+    <object id="548" name="Smooth Move" x="32" y="88" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -198,7 +208,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Smooth move</text>
     </object>
-    <object id="542" name="vsync" type="Gui.Slider" x="168" y="72" width="64" height="8">
+    <object id="542" name="vsync" type="Gui.Slider" x="168" y="80" width="64" height="8">
      <properties>
       <property name="configkey" value="vsync"/>
       <property name="platforms">Windows
@@ -216,10 +226,10 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">ON</text>
     </object>
-    <object id="544" name="Integer Scale" x="24" y="104" width="128" height="8">
+    <object id="544" name="Integer Scale" x="32" y="104" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Integer scale</text>
     </object>
-    <object id="545" name="Soft Scale" x="24" y="120" width="128" height="8">
+    <object id="545" name="Soft Scale" x="32" y="112" width="128" height="8">
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Soft scale</text>
     </object>
     <object id="546" name="canvasscaleint" type="Gui.Slider" x="168" y="104" width="64" height="8">
@@ -228,13 +238,13 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">${canvasscaleint}</text>
     </object>
-    <object id="547" name="canvasscalesoft" type="Gui.Slider" x="168" y="120" width="64" height="8">
+    <object id="547" name="canvasscalesoft" type="Gui.Slider" x="168" y="112" width="64" height="8">
      <properties>
       <property name="configkey" value="canvasscalesoft"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">${canvasscalesoft}</text>
     </object>
-    <object id="549" name="Smooth Move" x="24" y="168" width="128" height="8">
+    <object id="549" name="Smooth Move" x="32" y="152" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -242,7 +252,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Show FPS &amp; mem</text>
     </object>
-    <object id="550" name="drawstats" type="Gui.Slider" x="168" y="168" width="64" height="8">
+    <object id="550" name="drawstats" type="Gui.Slider" x="168" y="152" width="64" height="8">
      <properties>
       <property name="configkey" value="drawstats"/>
       <property name="platforms">Windows
@@ -251,7 +261,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">ON</text>
     </object>
-    <object id="552" name="Blood color" x="24" y="24" width="128" height="8">
+    <object id="552" name="Blood color" x="32" y="48" width="128" height="8">
      <properties>
       <property name="platforms">Windows
 OS X
@@ -259,7 +269,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Effect color</text>
     </object>
-    <object id="553" name="bloodcolor" type="Gui.Slider" x="168" y="24" width="64" height="8">
+    <object id="553" name="bloodcolor" type="Gui.Slider" x="168" y="48" width="64" height="8">
      <properties>
       <property name="configkey" value="bloodcolor"/>
       <property name="max" type="float" value="7"/>
@@ -278,6 +288,205 @@ Linux</property>
       </property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">Red</text>
+    </object>
+   </objectgroup>
+   <objectgroup id="68" name="controlsmenu" class="BeeShooter.Gui.Menu">
+    <properties>
+     <property name="backaction" value="closeMenu"/>
+     <property name="initialbutton" type="int" value="1"/>
+    </properties>
+    <object id="588" name="backing" x="0" y="0" width="256" height="224">
+     <properties>
+      <property name="color" type="color" value="#e0000000"/>
+     </properties>
+    </object>
+    <object id="559" name="KEYBOARD" x="96" y="16" width="96" height="8">
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">KEYBOARD</text>
+    </object>
+    <object id="583" name="CONTROLLER" x="88" y="112" width="96" height="8">
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">CONTROLLER</text>
+    </object>
+    <object id="560" name="LEFT" x="56" y="32" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">LEFT</text>
+    </object>
+    <object id="562" name="RIGHT" x="56" y="40" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">RIGHT</text>
+    </object>
+    <object id="576" name="FIRE" x="56" y="72" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">FIRE</text>
+    </object>
+    <object id="581" name="FIRE" x="56" y="128" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">FIRE</text>
+    </object>
+    <object id="570" name="key_right" x="136" y="40" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">RIGHT</text>
+    </object>
+    <object id="575" name="key_fire" x="136" y="72" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Z</text>
+    </object>
+    <object id="582" name="joy_fire" x="136" y="128" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">A</text>
+    </object>
+    <object id="563" name="UP" x="56" y="48" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">UP</text>
+    </object>
+    <object id="574" name="UP" x="8" y="80" width="112" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">CHANGE WEAPON</text>
+    </object>
+    <object id="579" name="UP" x="8" y="136" width="112" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">CHANGE WEAPON</text>
+    </object>
+    <object id="569" name="key_up" x="136" y="48" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">UP</text>
+    </object>
+    <object id="573" name="key_changeweapon" x="136" y="80" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">X</text>
+    </object>
+    <object id="580" name="joy_changeweapon" x="136" y="136" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">B</text>
+    </object>
+    <object id="564" name="DOWN" x="56" y="56" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">DOWN</text>
+    </object>
+    <object id="572" name="DOWN" x="56" y="88" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">SPEED</text>
+    </object>
+    <object id="577" name="DOWN" x="56" y="144" width="64" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="right">SPEED</text>
+    </object>
+    <object id="568" name="key_down" x="136" y="56" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">DOWN</text>
+    </object>
+    <object id="571" name="key_changespeed" x="136" y="88" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">C</text>
+    </object>
+    <object id="578" name="joy_speed" x="136" y="144" width="96" height="8">
+     <properties>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">X</text>
+    </object>
+    <object id="561" name="key_left" x="136" y="32" width="96" height="8">
+     <properties>
+      <property name="configkey" value="key_left"/>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">LEFT</text>
+    </object>
+    <object id="565" name="key_left" x="136" y="32" width="96" height="8">
+     <properties>
+      <property name="configkey" value="key_left"/>
+      <property name="platforms">Windows
+OS X
+Linux</property>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">LEFT</text>
+    </object>
+    <object id="586" name="Close" type="BeeShooter.Gui.Button" x="96" y="200" width="64" height="8">
+     <properties>
+      <property name="action" value="closeMenu"/>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Back</text>
+    </object>
+    <object id="587" name="cursor" type="Gui.Cursor" x="80" y="200" width="8" height="8">
+     <properties>
+      <property name="offsetx" type="float" value="-16"/>
+     </properties>
+     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">▶</text>
     </object>
    </objectgroup>
    <objectgroup id="41" name="highscores" class="BeeShooter.Gui.HighScoreMenu" visible="0">
@@ -569,7 +778,7 @@ Linux</property>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">▶</text>
     </object>
    </objectgroup>
-   <group id="42" name="help" class="BeeShooter.Gui.HelpScreen">
+   <group id="42" name="help" class="BeeShooter.Gui.HelpScreen" visible="0">
     <objectgroup draworder="index" id="43" name="controls" class="BeeShooter.Gui.Menu">
      <properties>
       <property name="backaction" value="closeMenu"/>
