@@ -62,7 +62,7 @@ function InputSetter:setInputFocused(f)
 end
 
 function InputSetter:loadConfigValue()
-    self:setString(Config[self.configkey])
+    self:setString(string.upper(Config[self.configkey]))
 end
 
 return InputSetter
