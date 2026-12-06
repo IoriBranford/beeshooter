@@ -2529,7 +2529,7 @@ return {
                 },
                 {
                   id = 574,
-                  name = "UP",
+                  name = "CHANGE WEAPON",
                   type = "",
                   shape = "text",
                   x = 8,
@@ -2551,7 +2551,7 @@ return {
                 },
                 {
                   id = 579,
-                  name = "UP",
+                  name = "CHANGE WEAPON",
                   type = "",
                   shape = "text",
                   x = 8,
@@ -2661,7 +2661,7 @@ return {
                 },
                 {
                   id = 572,
-                  name = "DOWN",
+                  name = "SPEED",
                   type = "",
                   shape = "text",
                   x = 56,
@@ -2683,7 +2683,7 @@ return {
                 },
                 {
                   id = 577,
-                  name = "DOWN",
+                  name = "SPEED",
                   type = "",
                   shape = "text",
                   x = 56,
@@ -2771,28 +2771,6 @@ return {
                 },
                 {
                   id = 561,
-                  name = "key_left",
-                  type = "Gui.InputSetter",
-                  shape = "text",
-                  x = 136,
-                  y = 32,
-                  width = 96,
-                  height = 8,
-                  rotation = 0,
-                  opacity = 1,
-                  visible = true,
-                  text = "LEFT",
-                  fontfamily = "Press Start 2P",
-                  pixelsize = 8,
-                  wrap = true,
-                  color = { 255, 255, 255 },
-                  properties = {
-                    ["configkey"] = "key_left",
-                    ["platforms"] = "Windows\nOS X\nLinux"
-                  }
-                },
-                {
-                  id = 565,
                   name = "key_left",
                   type = "Gui.InputSetter",
                   shape = "text",
