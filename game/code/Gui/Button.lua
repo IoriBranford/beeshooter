@@ -1,6 +1,7 @@
 local Audio      = require "System.Audio"
 local GuiObject    = require "Gui.GuiObject"
 local Platform     = require "System.Platform"
+local Config       = require "System.Config"
 
 ---@class Button:GuiObject
 ---@field label GuiObject?
@@ -54,6 +55,11 @@ end
 
 function Button:closeMenu()
     self.gui:popMenu()
+end
+
+function Button:resetConfig()
+    Config.reset()
+    Config.applyAll()
 end
 
 function Button:quitGame()
