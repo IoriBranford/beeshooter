@@ -29,14 +29,27 @@ function InputSetter:readyToChange()
     self:setString("?")
 end
 
+local function findExisting(prefix, value)
+    local others = Config.match(prefix)
+    for k,v in pairs(others) do
+        if v == value then
+            return k
+        end
+    end
+end
+
 function InputSetter:tryChange(cfgkeyprefix, reserved, value)
     if self.configkey:find(cfgkeyprefix) == 1
     and not reserved[value] then
+        local oldvalue = Config[self.configkey]
+        local k = findExisting(cfgkeyprefix, value)
+        if k then
+            Config[k] = oldvalue
+        end
+
         Config[self.configkey] = value
-        self:setString(value)
-    else
-        self:loadConfigValue()
     end
+    self.menu:loadConfigValues()
     self:setInputFocused(false)
 end
 
