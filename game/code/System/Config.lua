@@ -6,7 +6,7 @@ local Window               = require "System.Window"
 
 local filename = "config.lua"
 
-local config
+local config ---@type table<string,any>
 local defaultconfig
 
 local function fill(t1, t2)
@@ -161,6 +161,17 @@ function Config.applyAll()
 	for k in pairs(config) do
 		Config.apply(k)
 	end
+end
+
+function Config.matchKeys(pattern)
+	local matches
+	for k, v in pairs(config) do
+		if k:find(pattern) then
+			matches = matches or {}
+			matches[k] = v
+		end
+	end
+	return matches
 end
 
 setmetatable(Config, {
