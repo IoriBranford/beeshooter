@@ -5,6 +5,7 @@ local Config       = require "System.Config"
 
 ---@class Button:GuiObject
 ---@field label GuiObject?
+---@field menu Menu
 local Button = class(GuiObject)
 Button.ismenuitem = true
 
