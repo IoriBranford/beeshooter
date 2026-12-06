@@ -130,4 +130,19 @@ function GuiObject:reanchor(guiwidth, guiheight, screenwidth, screenheight)
     end
 end
 
+function GuiObject:keypressed(key)
+end
+
+function GuiObject:gamepadpressed(gamepad, button)
+end
+
+function GuiObject:touchpressed(id, x, y)
+end
+
+function GuiObject:touchmoved(id, x, y, dx, dy)
+end
+
+function GuiObject:touchreleased(id, x, y)
+end
+
 return GuiObject

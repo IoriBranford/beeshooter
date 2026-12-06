@@ -4,6 +4,7 @@ local GuiObject = require "Gui.GuiObject"
 ---@class Gui:GuiObject
 ---@field activemenu Menu
 ---@field menustack Menu[]
+---@field inputfocus GuiObject?
 local Gui = class(GuiObject)
 
 ---@param map string|table Tiled map exported to Lua, either table or filename
@@ -80,6 +81,7 @@ function Gui:setActiveMenu(menu)
         menu:doAction(menu.openaction)
     end
     self.activemenu = menu
+    self.inputfocus = menu
 end
 
 ---@param menu Menu
@@ -120,32 +122,32 @@ function Gui:clearMenuStack()
 end
 
 function Gui:keypressed(key)
-    if self.activemenu and self.activemenu.visible then
-        self.activemenu:keypressed(key)
+    if self.inputfocus then
+        self.inputfocus:keypressed(key)
     end
 end
 
 function Gui:gamepadpressed(gamepad, button)
-    if self.activemenu and self.activemenu.visible then
-        self.activemenu:gamepadpressed(gamepad, button)
+    if self.inputfocus then
+        self.inputfocus:gamepadpressed(gamepad, button)
     end
 end
 
 function Gui:touchpressed(id, x, y)
-    if self.activemenu and self.activemenu.visible then
-        self.activemenu:touchpressed(id, x, y)
+    if self.inputfocus then
+        self.inputfocus:touchpressed(id, x, y)
     end
 end
 
 function Gui:touchmoved(id, x, y, dx, dy)
-    if self.activemenu and self.activemenu.visible then
-        self.activemenu:touchmoved(id, x, y, dx, dy)
+    if self.inputfocus then
+        self.inputfocus:touchmoved(id, x, y, dx, dy)
     end
 end
 
 function Gui:touchreleased(id, x, y)
-    if self.activemenu and self.activemenu.visible then
-        self.activemenu:touchreleased(id, x, y)
+    if self.inputfocus then
+        self.inputfocus:touchreleased(id, x, y)
     end
 end
 
