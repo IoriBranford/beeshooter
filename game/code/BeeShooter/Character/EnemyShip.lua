@@ -160,12 +160,24 @@ local RandomColors = {
     0xffffff00, -- Yellow
 }
 
-function EnemyShip:setToConfigColor()
-    local color = Config.bloodcolor
-    if color == "Random" then
-        color = RandomColors[love.math.random(#RandomColors)]
+local BloodColors = {
+    Cherry = {0x40800f2f,0x40a4133c,0x40c9184a,0x40ff4d6d,0x40ff758f},
+    Meadow = {0x40d9ed92,0x40b5e48c,0x4099d98c,0x4076c893,0x4052b69a},
+    Ocean = {0x4000a6fb,0x400582ca,0x40006494,0x40003554,0x40051923},
+    Pastels = {0x40cdb4db,0x40ffc8dd,0x40ffafcc,0x40bde0fe,0x40a2d2ff},
+    Pinks = {0x40ffe5ec,0x40ffc2d1,0x40ffb3c6,0x40ff8fab,0x40fb6f92},
+}
+
+function EnemyShip:setBloodColor()
+    local colors = BloodColors[Config.bloodcolor]
+    if colors then
+        local color = colors[love.math.random(#colors)]
+        local r, g, b = Color.unpack(color)
+        self.sprite.red = r
+        self.sprite.green = g
+        self.sprite.blue = b
     else
-        local r, g, b = Color.unpack(Color[color] or 0xFFFF0000)
+        local r, g, b = self.sprite.red, self.sprite.green, self.sprite.blue
         self.sprite.red = r + (love.math.random() - .5) / 64
         self.sprite.green = g + (love.math.random() - .5) / 64
         self.sprite.blue = b + (love.math.random() - .5) / 64
@@ -176,7 +188,7 @@ function EnemyShip:Decal()
     self.x = self.x + love.math.random(-3, 3)
     self.y = self.y + love.math.random(-3, 3)
     self.sprite:randomizeTile()
-    self:setToConfigColor()
+    self:setBloodColor()
     self:Idler()
 end
 

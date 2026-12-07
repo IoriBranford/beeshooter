@@ -87,7 +87,7 @@ Linux</property>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">▶</text>
     </object>
    </objectgroup>
-   <objectgroup id="67" name="optionmenu" class="BeeShooter.Gui.Menu" visible="0">
+   <objectgroup id="67" name="optionmenu" class="BeeShooter.Gui.Menu">
     <properties>
      <property name="backaction" value="closeMenu"/>
      <property name="closeaction" value="saveOptions"/>
@@ -278,19 +278,18 @@ Linux</property>
 OS X
 Linux</property>
       <property name="valuestrings" type="list">
-       <item value="Red"/>
-       <item value="Green"/>
-       <item value="Blue"/>
-       <item value="Cyan"/>
-       <item value="Magenta"/>
-       <item value="White"/>
-       <item value="Black"/>
+       <item value="Default"/>
+       <item value="Cherry"/>
+       <item value="Meadow"/>
+       <item value="Ocean"/>
+       <item value="Pastels"/>
+       <item value="Pinks"/>
       </property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">Red</text>
     </object>
    </objectgroup>
-   <objectgroup id="68" name="controlsmenu" class="BeeShooter.Gui.Menu">
+   <objectgroup id="68" name="controlsmenu" class="BeeShooter.Gui.Menu" visible="0">
     <properties>
      <property name="backaction" value="closeMenu"/>
      <property name="initialbutton" type="int" value="1"/>

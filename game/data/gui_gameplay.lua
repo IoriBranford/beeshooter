@@ -1692,7 +1692,7 @@ return {
               id = 67,
               name = "optionmenu",
               class = "BeeShooter.Gui.Menu",
-              visible = false,
+              visible = true,
               opacity = 1,
               offsetx = 0,
               offsety = 0,
@@ -2268,13 +2268,12 @@ return {
                     ["min"] = 1,
                     ["platforms"] = "Windows\nOS X\nLinux",
                     ["valuestrings"] = {
-                      "Red",
-                      "Green",
-                      "Blue",
-                      "Cyan",
-                      "Magenta",
-                      "White",
-                      "Black"
+                      "Default",
+                      "Cherry",
+                      "Meadow",
+                      "Ocean",
+                      "Pastels",
+                      "Pinks"
                     }
                   }
                 }
@@ -2286,7 +2285,7 @@ return {
               id = 68,
               name = "controlsmenu",
               class = "BeeShooter.Gui.Menu",
-              visible = true,
+              visible = false,
               opacity = 1,
               offsetx = 0,
               offsety = 0,
