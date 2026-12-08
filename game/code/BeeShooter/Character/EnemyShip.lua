@@ -49,11 +49,12 @@ function EnemyShip:meleeAttack(damage)
     if hitbox then
         Stage.addCharacter({
             type = "EnemyMelee",
-            x = self.x,
-            y = self.y,
+            x = self.x + hitbox.x,
+            y = self.y + hitbox.y,
             width = hitbox.width,
             height = hitbox.height,
             hitbox = hitbox,
+            shape = hitbox.shape,
             hitdamageenemy = damage
         })
     end
