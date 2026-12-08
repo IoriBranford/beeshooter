@@ -1,13 +1,21 @@
 api_name (required; must match an api_name from the definitions CSV),field (name or description),english
-Spelling_Bee,name,Spelling Bee
-Spelling_Bee,description,Break all the secret letters in one run
-Queen_of_the_Skies,name,Queen of the Skies
-Queen_of_the_Skies,description,Kill all winged enemies in one run
+Buzz_In,name,Buzz In
+Buzz_In,description,Put a score on the Steam leaderboard
+Butthurt,name,Butthurt
+Butthurt,description,Sting an enemy
 Just_In_Time,name,Just In Time
 Just_In_Time,description,Kill the midboss or boss with 1 second or less on the clock
-No_Damage,name,No Damage
-No_Damage,description,Win without losing a powerup or a life
-Buzz_In,name,Buzz In
-Buzz_In,description,Put a score on the Steam leaderboard for the first time
-Butthurt,name,Butthurt
-Butthurt,description,Use your sting for the first time
+Honey_Hungry,name,Honey Hungry
+Honey_Hungry,description,Break all honey crystals out of their container in one game
+Spelling_Bee,name,Spelling Bee
+Spelling_Bee,description,Break all the secret letters in one game
+Double_Killer,name,Double Killer
+Double_Killer,description,Get all double-kill bonuses in one game
+Half_Million,name,Half Million
+Half_Million,description,Win a game with 500000 or more points
+Queen_of_the_Skies,name,Queen of the Skies
+Queen_of_the_Skies,description,Kill all winged enemies in one game
+No_Damage,name,Not a Prick
+No_Damage,description,Win a game without losing a powerup or a life
+Solid_Gold,name,Solid Gold
+Solid_Gold,description,Meet all other achievement requirements in one game
