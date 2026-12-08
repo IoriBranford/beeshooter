@@ -41,7 +41,7 @@ function PlayerShip:init()
     Character.init(self)
     local tile = self.tile
     local shapes = tile and tile.shapes
-    self.sting = shapes and shapes.sting or { x = 0, y = 12 }
+    self.stingpos = shapes and shapes.sting or { x = 0, y = 12 }
     self.score = 0
     self.lives = 2
     self.power = 1
@@ -170,11 +170,18 @@ function PlayerShip:fight()
             local stingrate = self.stingrate or 3
             if self.age % stingrate == 0 then
                 local x, y = Body.getPosition(self)
-                local sting = self.sting
+                local stingpos = self.stingpos
+                local stingdata = Database.get("JennySting")
+                local w, h = 4, 4
+                if stingdata then
+                    w = stingdata.width or 4
+                    h = stingdata.height or 4
+                end
                 Stage.addCharacter({
                     type = "JennySting",
-                    x = sting.x + x,
-                    y = sting.y + y
+                    x = stingpos.x + x - w/2,
+                    y = stingpos.y + y - h/2,
+                    width = w, height = h
                 })
             end
         end
