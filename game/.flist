@@ -5,3 +5,4 @@ shaders
 conf.lua
 main.lua
 version
+-x@../.gitignore
