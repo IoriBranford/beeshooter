@@ -183,16 +183,15 @@ function GamePhase.setPaused(pause)
     -- if pause then
     --     Audio.play("sounds/pause.ogg")
     -- end
-    gui.gamescreen.pausemenu:setHidden(not paused)
+    local pausemenu = gui.gamescreen.pausemenu
     if pause then
-        gui:setActiveMenu(gui.gamescreen.pausemenu)
+        gui:pushMenu(pausemenu)
         Audio.play(PauseSound)
-    end
-    if gui.gamescreen.controls then
-        if not pause then
-            gui:setActiveMenu(gui.gamescreen.controls)
-        end
-        gui.gamescreen.controls:setHidden(pause)
+    else
+        local popped
+        repeat
+            popped = gui:popMenu()
+        until not popped or popped == pausemenu
     end
 end
 
