@@ -103,13 +103,13 @@ end
 
 function Gui:popMenu()
     local menu = self.menustack[#self.menustack]
-    if not menu then
-        return
+    if menu then
+        menu:setHidden(true)
+        menu:doAction(menu.closeaction)
     end
-    menu:setHidden(true)
-    menu:doAction(menu.closeaction)
     self.menustack[#self.menustack] = nil
     self:setActiveMenu(self.menustack[#self.menustack])
+    return menu
 end
 
 function Gui:clearMenuStack()
