@@ -221,6 +221,7 @@ function EnemyShip:notifyHiddenBonus()
     if letterstr == "HONEY" then
         local Account = require("System.Account")
         print("Spelling Bee", Account.achieve("Spelling_Bee"))
+        Stage.Stats:inc("Spelling_Bee")
     end
     local message = string.format("SECRET ITEM!\n\n%s  %5d", letterstr, points)
     self.player:notifySecretBonus(points, message)
@@ -661,6 +662,7 @@ function EnemyShip:defeatMidBoss()
     if Stage.getTimeLeft() <= 60 then
         local Account = require "System.Account"
         print("Just_In_Time", Account.achieve("Just_In_Time"))
+        Stage.Stats:inc("Just_In_Time")
     end
     self.player:giveInvincibleTime(240)
     Stage.pauseTimerUntilNextEnemy()

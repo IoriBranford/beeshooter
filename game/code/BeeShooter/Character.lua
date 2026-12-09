@@ -272,6 +272,8 @@ local function fixedupdateDamage(self)
     if stung then
         local Account = require "System.Account"
         print("Butthurt", Account.achieve("Butthurt"))
+        local Stage = require "BeeShooter.Stage"
+        Stage.Stats:inc("Butthurt")
     end
     self.health = self.health - damage
     if self.health < 1 then
