@@ -113,7 +113,14 @@ end
 function Stage.init(startpoint)
     Stage.Stats = Stats {
         flyersspawned = 0,
-        flyerskilled = 0
+        flyerskilled = 0,
+        honeycontainers = 0,
+        honeycontainersopened = 0,
+        allenemiesdefeatedbonuses = 0,
+        allenemiesdefeatedbonusesearned = 0,
+        Spelling_Bee = 0,
+        Just_In_Time = 0,
+        Butthurt = 0
     }
     spriteshader = love.graphics.newShader("shaders/sprite.glsl")
     PlayerShip   = require "BeeShooter.Character.PlayerShip"
