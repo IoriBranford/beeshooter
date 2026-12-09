@@ -146,11 +146,13 @@ function MockAccount.uploadScore(leaderboard, score, details, callback)
         lb = leaderboards[leaderboard]
     end
 
-    callbacks[#callbacks+1] = function()
-        local err = MockAccount.mockerrors["uploadScore"] or
-            lb == nil and "No such leaderboard "..leaderboard
-        callback(err and {error = err} or
-            addScore(lb, score, details))
+    if callback then
+        callbacks[#callbacks+1] = function()
+            local err = MockAccount.mockerrors["uploadScore"] or
+                lb == nil and "No such leaderboard "..leaderboard
+            callback(err and {error = err} or
+                addScore(lb, score, details))
+        end
     end
 end
 
