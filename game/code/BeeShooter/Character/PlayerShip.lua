@@ -276,6 +276,19 @@ function PlayerShip:win()
     if Stage.Stats.flyerskilled >= Stage.Stats.flyersspawned then
         print("Queen_of_the_Skies", Account.achieve("Queen_of_the_Skies"))
     end
+    if 9999999 >= self.score and self.score >= 500000 then
+        print("Half_Million", Account.achieve("Half_Million"))
+    end
+    if not self.tookdamage
+    and 9999999 >= self.score and self.score >= 500000
+    and Stage.Stats.flyerskilled == Stage.Stats.flyersspawned
+    and Stage.Stats.honeycontainersopened == Stage.Stats.honeycontainers
+    and Stage.Stats.allenemiesdefeatedbonusesearned == Stage.Stats.allenemiesdefeatedbonuses
+    and Stage.Stats.Just_In_Time == 1
+    and Stage.Stats.Butthurt == 1
+    and Stage.Stats.Spelling_Bee == 1 then
+        print("Solid_Gold", Account.achieve("Solid_Gold"))
+    end
     GamePhase.openGameOverMenu()
 end
 

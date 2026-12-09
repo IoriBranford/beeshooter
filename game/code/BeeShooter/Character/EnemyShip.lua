@@ -662,7 +662,9 @@ function EnemyShip:defeatMidBoss()
     if Stage.getTimeLeft() <= 60 then
         local Account = require "System.Account"
         print("Just_In_Time", Account.achieve("Just_In_Time"))
-        Stage.Stats:inc("Just_In_Time")
+        if Stage.Stats.Just_In_Time == 0 then
+            Stage.Stats:inc("Just_In_Time")
+        end
     end
     self.player:giveInvincibleTime(240)
     Stage.pauseTimerUntilNextEnemy()
@@ -685,6 +687,9 @@ function EnemyShip:defeatBoss()
     if Stage.getTimeLeft() <= 60 then
         local Account = require "System.Account"
         print("Just_In_Time", Account.achieve("Just_In_Time"))
+        if Stage.Stats.Just_In_Time == 0 then
+            Stage.Stats:inc("Just_In_Time")
+        end
     end
     self.player:giveInvincibleTime(240)
     Stage.stop()
@@ -723,6 +728,14 @@ function EnemyShip:defeatWithAllEnemyBonus()
     if group:checkAllEnemyShipsDefeatedInWindow(window) then
         self.player:giveSecretBonus(bonus)
         group.allenemiesdefeatedbonus = nil
+
+        Stage.Stats:inc("allenemiesdefeatedbonusesearned")
+        Stage.Stats:print("allenemiesdefeatedbonusesearned")
+        if Stage.Stats.allenemiesdefeatedbonusesearned
+        == Stage.Stats.allenemiesdefeatedbonuses then
+            local Account = require "System.Account"
+            print("Double_Killer", Account.achieve("Double_Killer"))
+        end
     end
 end
 

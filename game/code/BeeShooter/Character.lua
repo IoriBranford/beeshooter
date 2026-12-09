@@ -32,6 +32,7 @@ local co_status = coroutine.status
 ---@field shootinterval number?
 ---@field shootcount number?
 ---@field isflyer boolean
+---@field iscontainer boolean
 local Character = class()
 
 local DefaultHitbox = {
@@ -218,10 +219,19 @@ function Character:defeat()
         return
     end
     self.defeated = true
+    local Stage = require "BeeShooter.Stage"
     if self.isflyer then
-        local Stage = require "BeeShooter.Stage"
         Stage.Stats:inc("flyerskilled")
         Stage.Stats:print("flyerskilled")
+    end
+    if self.iscontainer then
+        Stage.Stats:inc("honeycontainersopened")
+        Stage.Stats:print("honeycontainersopened")
+        if Stage.Stats.honeycontainersopened
+        == Stage.Stats.honeycontainers then
+            local Account = require "System.Account"
+            print("Honey_Hungry", Account.achieve("Honey_Hungry"))
+        end
     end
     self:setNextCoroutines(self.scriptdefeat or self.defaultDefeat)
 end
@@ -273,7 +283,9 @@ local function fixedupdateDamage(self)
         local Account = require "System.Account"
         print("Butthurt", Account.achieve("Butthurt"))
         local Stage = require "BeeShooter.Stage"
-        Stage.Stats:inc("Butthurt")
+        if Stage.Stats.Butthurt == 0 then
+            Stage.Stats:inc("Butthurt")
+        end
     end
     self.health = self.health - damage
     if self.health < 1 then

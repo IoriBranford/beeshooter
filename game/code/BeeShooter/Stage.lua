@@ -22,7 +22,6 @@ local s_format = string.format
 local Stage = {
     CameraWidth = 256,
     CameraHeight = 224,
-    Stats = nil ---@type Stats
 }
 
 local scene ---@type Scene
@@ -55,11 +54,24 @@ local function readMapObjectLayer(objectlayer)
             pointdatas[#pointdatas+1] = object
         else
             characters = characters or CharacterGroup()
-            characters.allenemiesdefeatedbonus = objectlayer.allenemiesdefeatedbonus
-            characters.allenemiesdefeatedbonuswindow = objectlayer.allenemiesdefeatedbonuswindow
             characters:add(object)
+            local typedata = Database.get(object.type)
+            if typedata and typedata.iscontainer then
+                Stage.Stats:inc("honeycontainers")
+                Stage.Stats:print("honeycontainers")
+            end
         end
         object.layer = objectlayer
+    end
+    if characters then
+        local bonus = objectlayer.allenemiesdefeatedbonus
+        local bonuswindow = objectlayer.allenemiesdefeatedbonuswindow
+        characters.allenemiesdefeatedbonus = bonus
+        characters.allenemiesdefeatedbonuswindow = bonuswindow
+        if (bonus or 0) > 0 and bonuswindow then
+            Stage.Stats:inc("allenemiesdefeatedbonuses")
+            Stage.Stats:print("allenemiesdefeatedbonuses")
+        end
     end
     if paths and pointdatas then
         for _, pointdata in ipairs(pointdatas) do
