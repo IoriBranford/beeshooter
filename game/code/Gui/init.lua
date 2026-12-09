@@ -5,6 +5,7 @@ local GuiObject = require "Gui.GuiObject"
 ---@field activemenu Menu
 ---@field menustack Menu[]
 ---@field inputfocus GuiObject?
+---@field oncanvas boolean
 local Gui = class(GuiObject)
 
 ---@param map string|table Tiled map exported to Lua, either table or filename

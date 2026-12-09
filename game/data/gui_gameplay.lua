@@ -1430,13 +1430,15 @@ return {
       id = 38,
       name = "normalui",
       class = "",
-      visible = true,
+      visible = false,
       opacity = 1,
       offsetx = 0,
       offsety = 0,
       parallaxx = 1,
       parallaxy = 1,
-      properties = {},
+      properties = {
+        ["oncanvas"] = true
+      },
       layers = {
         {
           type = "group",
@@ -7493,7 +7495,7 @@ return {
       id = 10,
       name = "touchui",
       class = "",
-      visible = false,
+      visible = true,
       opacity = 1,
       offsetx = 0,
       offsety = 0,

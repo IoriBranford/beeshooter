@@ -15,7 +15,10 @@
  <tileset firstgid="86" source="tilesets/Controls.tsx"/>
  <tileset firstgid="105" source="tilesets/AlienMind.tsx"/>
  <tileset firstgid="109" source="tilesets/WaspBoss.tsx"/>
- <group id="38" name="normalui">
+ <group id="38" name="normalui" visible="0">
+  <properties>
+   <property name="oncanvas" type="bool" value="true"/>
+  </properties>
   <group id="61" name="titlescreen">
    <imagelayer id="29" name="art">
     <image source="titleart.png" width="256" height="224"/>
@@ -1276,7 +1279,7 @@ You lose if Jenny's lives or timer run out.</text>
    </objectgroup>
   </group>
  </group>
- <group id="10" name="touchui" visible="0">
+ <group id="10" name="touchui">
   <group id="58" name="titlescreen">
    <imagelayer id="39" name="art">
     <image source="titleart.png" width="256" height="224"/>

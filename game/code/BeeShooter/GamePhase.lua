@@ -230,12 +230,16 @@ function GamePhase.draw(fixedfrac)
     Wallpaper.draw()
     Canvas.drawOnCanvas(function()
         Stage.draw(fixedfrac)
-        gui:draw()
+        if gui.oncanvas then
+            gui:draw()
+        end
     end)
     Canvas.drawCanvas()
-    -- Canvas.drawScaledToCanvas(function()
-    --     gui:draw()
-    -- end)
+    if not gui.oncanvas then
+        Canvas.drawScaledToCanvas(function()
+            gui:draw()
+        end)
+    end
 end
 
 return GamePhase
