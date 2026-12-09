@@ -48,6 +48,7 @@ zip/
 Honey Soldier*/
 sdk/
 tmp/
+.compiled/
 
 node_modules/
 love.js*/

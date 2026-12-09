@@ -48,6 +48,15 @@ pushd "$GAME_DIR"
 zip -r "$OUTDIR/$GAME_ASSET" $(cat $FLIST)
 popd
 
+if [ ! -z "$COMPILE_DIR" ]
+then
+	pushd "$GAME_DIR"
+	make -j -f compile.make OUTDIR="$COMPILE_DIR"
+	cd "$COMPILE_DIR"
+	zip -r "$OUTDIR/$GAME_ASSET" *
+	popd
+fi
+
 if [ ! -z "$CCDATA" ] && [ -d $CCDATA ]
 then
 	GAME_ZIP=${GAME_ZIP:="$GAME_ASSET.zip"}

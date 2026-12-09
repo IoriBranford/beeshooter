@@ -8,6 +8,9 @@
         "${3rd}/love2d/library",
         "${workspaceRoot}/luals/luasteam-v6.0.0"
     ],
+    "Lua.workspace.ignoreDir": [
+        "game/.compiled"
+    ],
     "Lua.workspace.checkThirdParty": false,
     "Lua.runtime.path": [
         "game/?.lua",
