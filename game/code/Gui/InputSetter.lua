@@ -24,8 +24,12 @@ end
 --     end
 -- end
 
+function InputSetter:isGamepadInput()
+    return self.configkey:find("^joy_")
+end
+
 function InputSetter:readyToChange()
-    if self.configkey:find("^joy_")
+    if self:isGamepadInput()
     and love.joystick.getJoystickCount() <= 0 then
         return
     end
