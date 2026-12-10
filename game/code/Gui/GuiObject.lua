@@ -119,12 +119,16 @@ function GuiObject:hideChildrenExcept(...)
 end
 
 function GuiObject:reanchor(guiwidth, guiheight, screenwidth, screenheight)
-    local anchorx = self.anchorx or 0
-    local anchory = self.anchory or 0
-    local dx = anchorx * (screenwidth-guiwidth)/2
-    local dy = anchory * (screenheight-guiheight)/2
-    self:resetPosition()
-    self:translate(dx, dy)
+    local anchorx = self.anchorx
+    local anchory = self.anchory
+    if type(anchorx) == "number" or type(anchory) == "number" then
+        anchorx = anchorx or 0
+        anchory = anchory or 0
+        local dx = anchorx * (screenwidth-guiwidth)/2
+        local dy = anchory * (screenheight-guiheight)/2
+        self:resetPosition()
+        self:translate(dx, dy)
+    end
     for i = 1, #self do
         self[i]:reanchor(guiwidth, guiheight, screenwidth, screenheight)
     end
