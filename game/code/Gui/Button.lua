@@ -61,6 +61,7 @@ end
 function Button:resetConfig()
     Config.reset()
     Config.applyAll()
+    self.menu:loadConfigValues()
 end
 
 function Button:quitGame()
