@@ -78,7 +78,7 @@ return {
         joy_changespeed = "x",
         joy_pause = "back",
         joy_pausemenu = "start",
-        joy_namingscheme = "XBOX",
+        joy_namingscheme = "Xbox",
 
         touch_changebutton = "BOTH",
 

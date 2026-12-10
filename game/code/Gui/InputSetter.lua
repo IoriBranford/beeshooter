@@ -1,5 +1,6 @@
 local Button = require "Gui.Button"
 local Config = require "System.Config"
+local ButtonNames = require "ButtonNames"
 
 ---@class InputSetter:Button
 ---@field inputdevice "keyboard"|"gamepad"
@@ -66,7 +67,12 @@ function InputSetter:setInputFocused(f)
 end
 
 function InputSetter:loadConfigValue()
-    self:setString(string.upper(Config[self.configkey]))
+    local b = Config[self.configkey]
+    if type(b) ~= "string" then return end
+
+    local bns = self:isGamepadInput() and ButtonNames[Config.joy_namingscheme]
+    b = bns and bns[b] or b:upper()
+    self:setString(b)
 end
 
 return InputSetter
