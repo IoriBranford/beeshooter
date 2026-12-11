@@ -44,18 +44,17 @@ esac
 
 ./make-version.sh
 
+COMPILE_DIR="$GAME_DIR/.compiled"
+
 pushd "$GAME_DIR"
 zip -r "$OUTDIR/$GAME_ASSET" $(cat $FLIST)
-popd
-
-if [ ! -z "$COMPILE_DIR" ]
+if [ -f compile.flist ] && [ ! -z "$(cat compile.flist)" ]
 then
-	pushd "$GAME_DIR"
 	make -j -f compile.make OUTDIR="$COMPILE_DIR"
 	cd "$COMPILE_DIR"
 	zip -r "$OUTDIR/$GAME_ASSET" *
-	popd
 fi
+popd
 
 if [ ! -z "$CCDATA" ] && [ -d $CCDATA ]
 then

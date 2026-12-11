@@ -1,5 +1,5 @@
 OUTDIR := .compiled
-SRC := $(shell find `cat .flist` -name '*.lua')
+SRC := $(wildcard $(shell cat compile.flist))
 OUT := $(foreach src,$(SRC),$(OUTDIR)/$(src))
 
 all: $(OUT)
