@@ -38,7 +38,7 @@ function GamePhase.loadphase(startpoint)
 
     gui = Gui.new("data/gui_gameplay.lua", Platform.IsMobile and "touchui" or "normalui")
     gui.titlescreen:setHidden(false)
-    gui.titlescreen:hideChildrenExcept("art", "mainmenu")
+    gui.titlescreen:hideChildrenExcept("art", "logo", "mainmenu")
     gui.gamescreen:setHidden(true)
     gui:pushMenu(gui.titlescreen.mainmenu)
 

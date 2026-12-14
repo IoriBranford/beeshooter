@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="69" nextobjectid="595">
+<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="14" tilewidth="16" tileheight="16" infinite="1" nextlayerid="70" nextobjectid="595">
  <editorsettings>
   <export target="gui_gameplay.lua" format="lua"/>
  </editorsettings>
@@ -23,7 +23,10 @@
    <imagelayer id="29" name="art">
     <image source="titleart.png" width="256" height="224"/>
    </imagelayer>
-   <objectgroup id="31" name="mainmenu" class="BeeShooter.Gui.Menu" visible="0">
+   <imagelayer id="69" name="logo" offsetx="136" offsety="144">
+    <image source="titlelogo.png" width="110" height="47"/>
+   </imagelayer>
+   <objectgroup id="31" name="mainmenu" class="BeeShooter.Gui.Menu">
     <properties>
      <property name="backaction" value="quitGame"/>
      <property name="initialbutton" type="int" value="1"/>
@@ -35,7 +38,7 @@
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Start</text>
     </object>
-    <object id="520" name="Start" type="BeeShooter.Gui.Button" x="32" y="136" width="128" height="8">
+    <object id="520" name="Start" type="BeeShooter.Gui.Button" x="24" y="136" width="128" height="8">
      <properties>
       <property name="action" value="openMenu"/>
       <property name="guipath" value="titlescreen.optionmenu"/>
@@ -43,13 +46,10 @@
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Options</text>
     </object>
-    <object id="189" name="Title" x="64" y="16" width="128" height="8">
-     <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">HONEY SOLDIER</text>
-    </object>
     <object id="192" name="Copyright" x="16" y="216" width="224" height="8">
      <text fontfamily="Teeny Tiny Pixls" pixelsize="5" wrap="1" color="#ffffff" halign="center" valign="center">(C) 2022-2026 IoriBranford</text>
     </object>
-    <object id="190" name="Quit" type="BeeShooter.Gui.Button" x="64" y="200" width="128" height="8">
+    <object id="190" name="Quit" type="BeeShooter.Gui.Button" x="24" y="200" width="128" height="8">
      <properties>
       <property name="action" value="quitGame"/>
       <property name="platforms">Windows
@@ -59,7 +59,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Quit</text>
     </object>
-    <object id="221" name="High Scores" type="BeeShooter.Gui.Button" x="48" y="168" width="128" height="8">
+    <object id="221" name="High Scores" type="BeeShooter.Gui.Button" x="24" y="168" width="128" height="8">
      <properties>
       <property name="action" value="openMenu"/>
       <property name="guipath" value="titlescreen.highscores"/>
@@ -67,7 +67,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">High Scores</text>
     </object>
-    <object id="521" name="Online Scores" type="BeeShooter.Gui.Button" x="56" y="184" width="128" height="8">
+    <object id="521" name="Online Scores" type="BeeShooter.Gui.Button" x="24" y="184" width="128" height="8">
      <properties>
       <property name="action" value="openMenu"/>
       <property name="guipath" value="titlescreen.onlinescores"/>
@@ -75,7 +75,7 @@ Linux</property>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff">Online Scores</text>
     </object>
-    <object id="369" name="Help" type="BeeShooter.Gui.Button" x="40" y="152" width="128" height="8">
+    <object id="369" name="Help" type="BeeShooter.Gui.Button" x="24" y="152" width="128" height="8">
      <properties>
       <property name="action" value="openMenu"/>
       <property name="guipath" value="titlescreen.help.controls"/>
@@ -290,7 +290,7 @@ Linux</property>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">Red</text>
     </object>
    </objectgroup>
-   <objectgroup id="68" name="controlsmenu" class="BeeShooter.Gui.Menu">
+   <objectgroup id="68" name="controlsmenu" class="BeeShooter.Gui.Menu" visible="0">
     <properties>
      <property name="backaction" value="closeMenu"/>
      <property name="initialbutton" type="int" value="1"/>
