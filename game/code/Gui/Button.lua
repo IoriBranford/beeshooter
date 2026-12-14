@@ -9,12 +9,6 @@ local Config       = require "System.Config"
 local Button = class(GuiObject)
 Button.ismenuitem = true
 
-function Button:init()
-    GuiObject.init(self)
-    local action = self.action
-    self.action = self[action] or Button.playInvalidSound
-end
-
 function Button:setHidden(hidden)
     GuiObject.setHidden(self, hidden)
     if self.label then
@@ -30,9 +24,7 @@ end
 
 function Button:press()
     self:onDeselect()
-    if self.action then
-        self:action()
-    end
+    self:doAction(self.action)
 end
 
 function Button:onSelect()
