@@ -1858,10 +1858,9 @@ return {
                   halign = "center",
                   properties = {
                     ["configkey"] = "soundvolume",
-                    ["increment"] = 0.125,
-                    ["max"] = 1,
-                    ["min"] = 0,
-                    ["units"] = "percent"
+                    ["increment"] = 10,
+                    ["max"] = 100,
+                    ["min"] = 0
                   }
                 },
                 {
@@ -1884,10 +1883,9 @@ return {
                   halign = "center",
                   properties = {
                     ["configkey"] = "musicvolume",
-                    ["increment"] = 0.125,
-                    ["max"] = 1,
-                    ["min"] = 0,
-                    ["units"] = "percent"
+                    ["increment"] = 10,
+                    ["max"] = 100,
+                    ["min"] = 0
                   }
                 },
                 {
@@ -2276,7 +2274,7 @@ return {
               id = 68,
               name = "controlsmenu",
               class = "BeeShooter.Gui.Menu",
-              visible = false,
+              visible = true,
               opacity = 1,
               offsetx = 0,
               offsety = 0,
@@ -3612,7 +3610,7 @@ return {
               id = 66,
               name = "onlinescores",
               class = "BeeShooter.Gui.OnlineHighScoreMenu",
-              visible = true,
+              visible = false,
               opacity = 1,
               offsetx = 0,
               offsety = 0,

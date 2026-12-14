@@ -17,7 +17,7 @@ function Audio.play(file, track)
     if clip then
         clip:stop()
         clip:play(track)
-        clip:setVolume(Config.soundvolume)
+        clip:setVolume(Config.soundvolume/100)
     end
     return clip
 end
@@ -29,7 +29,7 @@ end
 
 function Audio.setMusicVolume(volume)
     if music then
-        music:setVolume(volume)
+        music:setVolume(volume/100)
     end
 end
 
@@ -62,7 +62,7 @@ function Audio.playMusic(file, track)
     Audio.stopMusic()
     music = Audio.play(file, track)
     if music then
-        music:setVolume(Config.musicvolume)
+        music:setVolume(Config.musicvolume/100)
     end
     return music
 end

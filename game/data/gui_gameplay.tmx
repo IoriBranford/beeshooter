@@ -132,20 +132,18 @@ Linux</property>
     <object id="528" name="soundvolume" type="Gui.Slider" x="168" y="136" width="64" height="8">
      <properties>
       <property name="configkey" value="soundvolume"/>
-      <property name="increment" type="float" value="0.125"/>
-      <property name="max" type="float" value="1"/>
+      <property name="increment" type="float" value="10"/>
+      <property name="max" type="float" value="100"/>
       <property name="min" type="float" value="0"/>
-      <property name="units" value="percent"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">50</text>
     </object>
     <object id="529" name="musicvolume" type="Gui.Slider" x="168" y="128" width="64" height="8">
      <properties>
       <property name="configkey" value="musicvolume"/>
-      <property name="increment" type="float" value="0.125"/>
-      <property name="max" type="float" value="1"/>
+      <property name="increment" type="float" value="10"/>
+      <property name="max" type="float" value="100"/>
       <property name="min" type="float" value="0"/>
-      <property name="units" value="percent"/>
      </properties>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">50</text>
     </object>
@@ -286,7 +284,7 @@ Linux</property>
      <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center">Red</text>
     </object>
    </objectgroup>
-   <objectgroup id="68" name="controlsmenu" class="BeeShooter.Gui.Menu" visible="0">
+   <objectgroup id="68" name="controlsmenu" class="BeeShooter.Gui.Menu">
     <properties>
      <property name="backaction" value="closeMenu"/>
      <property name="initialbutton" type="int" value="1"/>
@@ -627,7 +625,7 @@ Linux</property>
      <text fontfamily="Teeny Tiny Pixls" pixelsize="5" wrap="1" color="#ffffff" halign="right" valign="center">1970/01/01 00:00:00</text>
     </object>
    </objectgroup>
-   <objectgroup id="66" name="onlinescores" class="BeeShooter.Gui.OnlineHighScoreMenu">
+   <objectgroup id="66" name="onlinescores" class="BeeShooter.Gui.OnlineHighScoreMenu" visible="0">
     <properties>
      <property name="backaction" value="closeMenu"/>
      <property name="initialbutton" type="int" value="1"/>
