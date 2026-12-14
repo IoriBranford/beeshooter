@@ -57,6 +57,7 @@ function GamePhase.resize()
     Wallpaper.reload()
     screenwidth, screenheight = Canvas.inverseTransformVector(screenwidth, screenheight)
     gui:resize(screenwidth, screenheight)
+    love.mouse.setVisible(not Config.fullscreen)
 end
 
 function GamePhase.quitphase()
@@ -134,23 +135,23 @@ function GamePhase.keypressed(key)
     gui:keypressed(key)
 end
 
-function GamePhase.mousepressed(x, y, button, istouch)
-    if not istouch and button == 1 then
-        GamePhase.touchpressed("mouse", x, y)
-    end
-end
+-- function GamePhase.mousepressed(x, y, button, istouch)
+--     if not istouch and button == 1 then
+--         GamePhase.touchpressed("mouse", x, y)
+--     end
+-- end
 
-function GamePhase.mousemoved(x, y, dx, dy, istouch)
-    if not istouch and love.mouse.isDown(1) then
-        gui:touchmoved("mouse", x, y, dx, dy)
-    end
-end
+-- function GamePhase.mousemoved(x, y, dx, dy, istouch)
+--     if not istouch and love.mouse.isDown(1) then
+--         gui:touchmoved("mouse", x, y, dx, dy)
+--     end
+-- end
 
-function GamePhase.mousereleased(x, y, button, istouch)
-    if not istouch and button == 1 then
-        gui:touchreleased("mouse")
-    end
-end
+-- function GamePhase.mousereleased(x, y, button, istouch)
+--     if not istouch and button == 1 then
+--         gui:touchreleased("mouse")
+--     end
+-- end
 
 function GamePhase.touchpressed(id, x, y)
     gui:touchpressed(id, x, y)
