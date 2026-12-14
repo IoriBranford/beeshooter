@@ -60,6 +60,10 @@ function Slider:setValue(value)
     self:doAction(self.valuesetaction)
 end
 
+function Slider:action()
+    self:changeValue(1)
+end
+
 function Slider:changeValue(dir)
     if self.action == "bindInput" then
         return
