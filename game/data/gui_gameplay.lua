@@ -1491,7 +1491,7 @@ return {
               id = 31,
               name = "mainmenu",
               class = "BeeShooter.Gui.Menu",
-              visible = true,
+              visible = false,
               opacity = 1,
               offsetx = 0,
               offsety = 0,
@@ -1520,8 +1520,7 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
-                    ["action"] = "startGame",
-                    ["pressedsound"] = "sounds/enemyshot1.mp3"
+                    ["action"] = "startGame"
                   }
                 },
                 {
@@ -1543,8 +1542,7 @@ return {
                   color = { 255, 255, 255 },
                   properties = {
                     ["action"] = "openMenu",
-                    ["guipath"] = "titlescreen.optionmenu",
-                    ["pressedsound"] = "sounds/enemyshot1.mp3"
+                    ["guipath"] = "titlescreen.optionmenu"
                   }
                 },
                 {
@@ -1587,8 +1585,7 @@ return {
                   color = { 255, 255, 255 },
                   properties = {
                     ["action"] = "quitGame",
-                    ["platforms"] = "Windows\nMac OS X\nLinux",
-                    ["pressedsound"] = "sounds/enemyshot1.mp3"
+                    ["platforms"] = "Windows\nMac OS X\nLinux"
                   }
                 },
                 {
@@ -1610,8 +1607,7 @@ return {
                   color = { 255, 255, 255 },
                   properties = {
                     ["action"] = "openMenu",
-                    ["guipath"] = "titlescreen.highscores",
-                    ["pressedsound"] = "sounds/enemyshot1.mp3"
+                    ["guipath"] = "titlescreen.highscores"
                   }
                 },
                 {
@@ -1633,8 +1629,7 @@ return {
                   color = { 255, 255, 255 },
                   properties = {
                     ["action"] = "openMenu",
-                    ["guipath"] = "titlescreen.onlinescores",
-                    ["pressedsound"] = "sounds/enemyshot1.mp3"
+                    ["guipath"] = "titlescreen.onlinescores"
                   }
                 },
                 {
@@ -1656,8 +1651,7 @@ return {
                   color = { 255, 255, 255 },
                   properties = {
                     ["action"] = "openMenu",
-                    ["guipath"] = "titlescreen.help.controls",
-                    ["pressedsound"] = "sounds/enemyshot1.mp3"
+                    ["guipath"] = "titlescreen.help.controls"
                   }
                 },
                 {
@@ -1678,6 +1672,7 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["movesound"] = "sounds/enemyshot1.mp3",
                     ["offsetx"] = -16
                   }
                 }
@@ -1689,7 +1684,7 @@ return {
               id = 67,
               name = "optionmenu",
               class = "BeeShooter.Gui.Menu",
-              visible = false,
+              visible = true,
               opacity = 1,
               offsetx = 0,
               offsety = 0,
@@ -1820,6 +1815,7 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["movesound"] = "sounds/enemyshot1.mp3",
                     ["offsetx"] = -16
                   }
                 },
@@ -2824,6 +2820,7 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["movesound"] = "sounds/enemyshot1.mp3",
                     ["offsetx"] = -16
                   }
                 },
@@ -2973,6 +2970,7 @@ return {
                   wrap = true,
                   color = { 255, 255, 255 },
                   properties = {
+                    ["movesound"] = "sounds/enemyshot1.mp3",
                     ["offsetx"] = -16
                   }
                 },
@@ -3614,7 +3612,7 @@ return {
               id = 66,
               name = "onlinescores",
               class = "BeeShooter.Gui.OnlineHighScoreMenu",
-              visible = false,
+              visible = true,
               opacity = 1,
               offsetx = 0,
               offsety = 0,
