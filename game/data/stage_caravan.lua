@@ -7964,7 +7964,7 @@ return {
                   visible = true,
                   properties = {
                     ["action"] = "",
-                    ["subscript"] = "faceSpriteX(self, 1)\nenterForeground(self)\nsetShooting(self, shootAtPlayer, 1, 3)"
+                    ["subscript"] = "faceSpriteX(self, -1)\nenterForeground(self)\nsetShooting(self, shootAtPlayer, 1, 3)"
                   }
                 },
                 {
@@ -8212,7 +8212,7 @@ return {
                   visible = true,
                   properties = {
                     ["action"] = "",
-                    ["subscript"] = "faceSpriteX(self, 1)\nenterForeground(self)\nself.speed = slowspeed or 2\nsetShooting(self, shootAtPlayer, 3, 2)"
+                    ["subscript"] = "faceSpriteX(self, -1)\nenterForeground(self)\nself.speed = slowspeed or 2\nsetShooting(self, shootAtPlayer, 3, 2)"
                   }
                 },
                 {
