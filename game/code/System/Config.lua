@@ -29,7 +29,7 @@ function Config.reset()
 	---@field [string] number|boolean|string|table
 	config = {
         debug = false,
-        fullscreen = false,
+        fullscreen = true,
 		maximize = true,
         fullscreenexclusive = false,
         fullscreendevice = 1,
