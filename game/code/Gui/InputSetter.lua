@@ -39,7 +39,7 @@ function InputSetter:readyToChange()
 end
 
 local function findExisting(prefix, value)
-    local others = Config.match(prefix)
+    local others = Config.matchKeys(prefix)
     for k,v in pairs(others) do
         if v == value then
             return k
