@@ -9,8 +9,8 @@ return {
   height = 20,
   tilewidth = 16,
   tileheight = 16,
-  nextlayerid = 400,
-  nextobjectid = 4402,
+  nextlayerid = 405,
+  nextobjectid = 4474,
   backgroundcolor = { 58, 29, 4 },
   properties = {},
   tilesets = {
@@ -7238,7 +7238,7 @@ return {
               id = 20,
               name = "room6fly",
               class = "",
-              visible = true,
+              visible = false,
               opacity = 1,
               offsetx = 0,
               offsety = 0,
@@ -7570,6 +7570,1032 @@ return {
                   visible = true,
                   properties = {
                     ["action"] = "spawnCharacters"
+                  }
+                }
+              }
+            },
+            {
+              type = "objectgroup",
+              draworder = "topdown",
+              id = 400,
+              name = "room6fly1",
+              class = "",
+              visible = true,
+              opacity = 1,
+              offsetx = 0,
+              offsety = 0,
+              parallaxx = 1,
+              parallaxy = 1,
+              properties = {},
+              objects = {
+                {
+                  id = 4402,
+                  name = "",
+                  type = "Path",
+                  shape = "polyline",
+                  x = 272,
+                  y = 2832,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  polyline = {
+                    { x = 0, y = 0 },
+                    { x = -152, y = 0 },
+                    { x = -176, y = 8 },
+                    { x = -200, y = 24 },
+                    { x = -216, y = 48 },
+                    { x = -224, y = 80 },
+                    { x = -216, y = 112 },
+                    { x = -200, y = 136 },
+                    { x = -176, y = 152 },
+                    { x = -152, y = 160 },
+                    { x = 4, y = 160 }
+                  },
+                  properties = {}
+                },
+                {
+                  id = 4403,
+                  name = "",
+                  type = "Fly",
+                  shape = "rectangle",
+                  x = 272,
+                  y = 2832,
+                  width = 32,
+                  height = 32,
+                  rotation = 0,
+                  opacity = 1,
+                  gid = 2147484155,
+                  visible = true,
+                  properties = {
+                    ["collidable"] = false,
+                    ["color"] = "#80ffffff",
+                    ["z"] = -10
+                  }
+                },
+                {
+                  id = 4404,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 280,
+                  y = 2936,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4407,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 296,
+                  y = 2952,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4408,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 288,
+                  y = 2952,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4409,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 296,
+                  y = 2952,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4410,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 120,
+                  y = 2832,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "faceSpriteX(self, 1)\nenterForeground(self)\nsetShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4411,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 96,
+                  y = 2984,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "faceSpriteX(self, 1)\nsetShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4413,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 56,
+                  y = 2944,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4414,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 48,
+                  y = 2912,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4416,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 72,
+                  y = 2856,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4418,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 272,
+                  y = 2832,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "enterBackground(self)\nself.speed = fastspeed or 3"
+                  }
+                },
+                {
+                  id = 4419,
+                  name = "spawnCharacters",
+                  type = "Trigger",
+                  shape = "point",
+                  x = -24,
+                  y = 2816,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "spawnCharacters"
+                  }
+                }
+              }
+            },
+            {
+              type = "objectgroup",
+              draworder = "topdown",
+              id = 401,
+              name = "room6fly2",
+              class = "",
+              visible = true,
+              opacity = 1,
+              offsetx = 0,
+              offsety = 0,
+              parallaxx = 1,
+              parallaxy = 1,
+              properties = {},
+              objects = {
+                {
+                  id = 4420,
+                  name = "",
+                  type = "Path",
+                  shape = "polyline",
+                  x = -16,
+                  y = 2784,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  polyline = {
+                    { x = 0, y = 0 },
+                    { x = 152, y = 0 },
+                    { x = 176, y = 8 },
+                    { x = 200, y = 24 },
+                    { x = 216, y = 48 },
+                    { x = 224, y = 80 },
+                    { x = 216, y = 112 },
+                    { x = 200, y = 136 },
+                    { x = 176, y = 152 },
+                    { x = 152, y = 160 },
+                    { x = -4, y = 160 }
+                  },
+                  properties = {}
+                },
+                {
+                  id = 4421,
+                  name = "",
+                  type = "Fly",
+                  shape = "rectangle",
+                  x = -16,
+                  y = 2784,
+                  width = 32,
+                  height = 32,
+                  rotation = 0,
+                  opacity = 1,
+                  gid = 507,
+                  visible = true,
+                  properties = {
+                    ["collidable"] = false,
+                    ["color"] = "#80ffffff",
+                    ["z"] = -10
+                  }
+                },
+                {
+                  id = 4422,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -24,
+                  y = 2888,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4423,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -40,
+                  y = 2904,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4424,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -32,
+                  y = 2904,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4425,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -40,
+                  y = 2904,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4426,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 136,
+                  y = 2784,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "faceSpriteX(self, 1)\nenterForeground(self)\nsetShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4427,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 160,
+                  y = 2936,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "faceSpriteX(self, 1)\nsetShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4428,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 200,
+                  y = 2896,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4429,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 208,
+                  y = 2864,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4430,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 184,
+                  y = 2808,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4431,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -16,
+                  y = 2784,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "enterBackground(self)\nself.speed = fastspeed or 3"
+                  }
+                },
+                {
+                  id = 4432,
+                  name = "spawnCharacters",
+                  type = "Trigger",
+                  shape = "point",
+                  x = 280,
+                  y = 2768,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "spawnCharacters"
+                  }
+                }
+              }
+            },
+            {
+              type = "objectgroup",
+              draworder = "topdown",
+              id = 403,
+              name = "room6fly3",
+              class = "",
+              visible = true,
+              opacity = 1,
+              offsetx = 0,
+              offsety = 0,
+              parallaxx = 1,
+              parallaxy = 1,
+              properties = {},
+              objects = {
+                {
+                  id = 4446,
+                  name = "",
+                  type = "Path",
+                  shape = "polyline",
+                  x = -32,
+                  y = 2848,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  polyline = {
+                    { x = 48, y = 0 },
+                    { x = 152, y = 0 },
+                    { x = 176, y = -8 },
+                    { x = 200, y = -24 },
+                    { x = 216, y = -48 },
+                    { x = 224, y = -80 },
+                    { x = 216, y = -112 },
+                    { x = 200, y = -136 },
+                    { x = 176, y = -152 },
+                    { x = 152, y = -160 },
+                    { x = 8, y = -160 }
+                  },
+                  properties = {}
+                },
+                {
+                  id = 4447,
+                  name = "",
+                  type = "Fly",
+                  shape = "rectangle",
+                  x = 16,
+                  y = 2848,
+                  width = 32,
+                  height = 32,
+                  rotation = 0,
+                  opacity = 1,
+                  gid = 507,
+                  visible = true,
+                  properties = {
+                    ["collidable"] = false,
+                    ["color"] = "#80ffffff",
+                    ["z"] = -10
+                  }
+                },
+                {
+                  id = 4448,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -24,
+                  y = 2796,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4449,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -40,
+                  y = 2812,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4450,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -32,
+                  y = 2812,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4451,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = -40,
+                  y = 2812,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4452,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 120,
+                  y = 2848,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "faceSpriteX(self, 1)\nenterForeground(self)\nself.speed = slowspeed or 2\nsetShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4453,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 144,
+                  y = 2696,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4454,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 184,
+                  y = 2736,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4455,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 192,
+                  y = 2768,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4456,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 168,
+                  y = 2824,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4457,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 16,
+                  y = 2848,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "enterBackground(self)\nself.speed = fastspeed or 3"
+                  }
+                },
+                {
+                  id = 4472,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 120,
+                  y = 2688,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "self.speed = fastspeed or 3"
+                  }
+                },
+                {
+                  id = 4458,
+                  name = "spawnCharacters",
+                  type = "Trigger",
+                  shape = "point",
+                  x = 280,
+                  y = 2676,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "spawnCharacters"
+                  }
+                }
+              }
+            },
+            {
+              type = "objectgroup",
+              draworder = "topdown",
+              id = 404,
+              name = "room6fly4",
+              class = "",
+              visible = true,
+              opacity = 1,
+              offsetx = 0,
+              offsety = 0,
+              parallaxx = 1,
+              parallaxy = 1,
+              properties = {},
+              objects = {
+                {
+                  id = 4459,
+                  name = "",
+                  type = "Path",
+                  shape = "polyline",
+                  x = 288,
+                  y = 2688,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  polyline = {
+                    { x = -48, y = 0 },
+                    { x = -152, y = 0 },
+                    { x = -176, y = 8 },
+                    { x = -200, y = 24 },
+                    { x = -216, y = 48 },
+                    { x = -224, y = 80 },
+                    { x = -216, y = 112 },
+                    { x = -200, y = 136 },
+                    { x = -176, y = 152 },
+                    { x = -152, y = 160 },
+                    { x = -8, y = 160 }
+                  },
+                  properties = {}
+                },
+                {
+                  id = 4460,
+                  name = "",
+                  type = "Fly",
+                  shape = "rectangle",
+                  x = 240,
+                  y = 2688,
+                  width = 32,
+                  height = 32,
+                  rotation = 0,
+                  opacity = 1,
+                  gid = 2147484155,
+                  visible = true,
+                  properties = {
+                    ["collidable"] = false,
+                    ["color"] = "#80ffffff",
+                    ["z"] = -10
+                  }
+                },
+                {
+                  id = 4461,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 280,
+                  y = 2740,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4462,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 296,
+                  y = 2724,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4463,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 288,
+                  y = 2724,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4464,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 296,
+                  y = 2724,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 1, 3)"
+                  }
+                },
+                {
+                  id = 4465,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 136,
+                  y = 2688,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "faceSpriteX(self, 1)\nenterForeground(self)\nself.speed = slowspeed or 2\nsetShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4466,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 112,
+                  y = 2840,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4467,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 72,
+                  y = 2800,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4468,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 64,
+                  y = 2768,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4469,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 88,
+                  y = 2712,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "setShooting(self, shootAtPlayer, 3, 2)"
+                  }
+                },
+                {
+                  id = 4470,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 240,
+                  y = 2688,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "enterBackground(self)\nself.speed = fastspeed or 3"
+                  }
+                },
+                {
+                  id = 4471,
+                  name = "spawnCharacters",
+                  type = "Trigger",
+                  shape = "point",
+                  x = -40,
+                  y = 2676,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "spawnCharacters"
+                  }
+                },
+                {
+                  id = 4473,
+                  name = "",
+                  type = "PathPoint",
+                  shape = "point",
+                  x = 136,
+                  y = 2848,
+                  width = 0,
+                  height = 0,
+                  rotation = 0,
+                  opacity = 1,
+                  visible = true,
+                  properties = {
+                    ["action"] = "",
+                    ["subscript"] = "self.speed = fastspeed or 3"
                   }
                 }
               }
@@ -7938,7 +8964,7 @@ return {
               parallaxx = 1,
               parallaxy = 1,
               properties = {
-                ["allenemiesdefeatedbonus"] = 10000,
+                ["allenemiesdefeatedbonus"] = 25000,
                 ["allenemiesdefeatedbonuswindow"] = 30
               },
               objects = {

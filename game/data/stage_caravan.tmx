@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="1" backgroundcolor="#3a1d04" nextlayerid="400" nextobjectid="4402">
+<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="1" backgroundcolor="#3a1d04" nextlayerid="405" nextobjectid="4474">
  <editorsettings>
   <chunksize width="16" height="14"/>
   <export target="stage_caravan.lua" format="lua"/>
@@ -893,7 +893,7 @@ end</property>
     <object id="1945" template="enemies/HoneyCell.tx" x="64" y="3056"/>
     <object id="1946" template="triggers/SpawnCharacters.tx" x="-72" y="3064"/>
    </objectgroup>
-   <objectgroup id="20" name="room6fly">
+   <objectgroup id="20" name="room6fly" visible="0">
     <object id="152" type="Path" x="272" y="2832">
      <polyline points="0,0 -152,0 -176,8 -200,24 -216,48 -224,80 -216,112 -200,136 -176,152 -152,160 -136,160 -112,152 -88,136 -72,112 -64,80 -72,48 -88,24 -112,8 -136,0 -288,0"/>
     </object>
@@ -980,6 +980,298 @@ self.speed = fastspeed or 3</property>
      </properties>
     </object>
     <object id="476" template="triggers/SpawnCharacters.tx" x="-24" y="2816"/>
+   </objectgroup>
+   <objectgroup id="400" name="room6fly1">
+    <object id="4402" type="Path" x="272" y="2832">
+     <polyline points="0,0 -152,0 -176,8 -200,24 -216,48 -224,80 -216,112 -200,136 -176,152 -152,160 4,160"/>
+    </object>
+    <object id="4403" template="enemies/FlyLeftBackground.tx" x="272" y="2832"/>
+    <object id="4404" template="enemies/PathPoint.tx" x="280" y="2936">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+    </object>
+    <object id="4407" template="enemies/PathPoint.tx" x="296" y="2952">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+    </object>
+    <object id="4408" template="enemies/PathPoint.tx" x="288" y="2952">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+    </object>
+    <object id="4409" template="enemies/PathPoint.tx" x="296" y="2952">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+    </object>
+    <object id="4410" template="enemies/PathPoint.tx" x="120" y="2832">
+     <properties>
+      <property name="subscript">faceSpriteX(self, 1)
+enterForeground(self)
+setShooting(self, shootAtPlayer, 1, 3)</property>
+     </properties>
+    </object>
+    <object id="4411" template="enemies/PathPoint.tx" x="96" y="2984">
+     <properties>
+      <property name="subscript">faceSpriteX(self, 1)
+setShooting(self, shootAtPlayer, 1, 3)</property>
+     </properties>
+    </object>
+    <object id="4413" template="enemies/PathPoint.tx" x="56" y="2944">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+    </object>
+    <object id="4414" template="enemies/PathPoint.tx" x="48" y="2912">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+    </object>
+    <object id="4416" template="enemies/PathPoint.tx" x="72" y="2856">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+    </object>
+    <object id="4418" template="enemies/PathPoint.tx" x="272" y="2832">
+     <properties>
+      <property name="subscript">enterBackground(self)
+self.speed = fastspeed or 3</property>
+     </properties>
+    </object>
+    <object id="4419" template="triggers/SpawnCharacters.tx" x="-24" y="2816"/>
+   </objectgroup>
+   <objectgroup id="401" name="room6fly2">
+    <object id="4420" type="Path" x="-16" y="2784">
+     <polyline points="0,0 152,0 176,8 200,24 216,48 224,80 216,112 200,136 176,152 152,160 -4,160"/>
+    </object>
+    <object id="4421" template="enemies/FlyLeftBackground.tx" gid="507" x="-16" y="2784" rotation="0"/>
+    <object id="4422" template="enemies/PathPoint.tx" gid="0" x="-24" y="2888" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4423" template="enemies/PathPoint.tx" gid="0" x="-40" y="2904" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4424" template="enemies/PathPoint.tx" gid="0" x="-32" y="2904" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4425" template="enemies/PathPoint.tx" gid="0" x="-40" y="2904" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4426" template="enemies/PathPoint.tx" gid="0" x="136" y="2784" rotation="0">
+     <properties>
+      <property name="subscript">faceSpriteX(self, 1)
+enterForeground(self)
+setShooting(self, shootAtPlayer, 1, 3)</property>
+     </properties>
+     <point/>
+    </object>
+    <object id="4427" template="enemies/PathPoint.tx" gid="0" x="160" y="2936" rotation="0">
+     <properties>
+      <property name="subscript">faceSpriteX(self, 1)
+setShooting(self, shootAtPlayer, 1, 3)</property>
+     </properties>
+     <point/>
+    </object>
+    <object id="4428" template="enemies/PathPoint.tx" gid="0" x="200" y="2896" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4429" template="enemies/PathPoint.tx" gid="0" x="208" y="2864" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4430" template="enemies/PathPoint.tx" gid="0" x="184" y="2808" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4431" template="enemies/PathPoint.tx" gid="0" x="-16" y="2784" rotation="0">
+     <properties>
+      <property name="subscript">enterBackground(self)
+self.speed = fastspeed or 3</property>
+     </properties>
+     <point/>
+    </object>
+    <object id="4432" template="triggers/SpawnCharacters.tx" gid="0" x="280" y="2768" rotation="0">
+     <point/>
+    </object>
+   </objectgroup>
+   <objectgroup id="403" name="room6fly3">
+    <object id="4446" type="Path" x="-32" y="2848">
+     <polyline points="48,0 152,0 176,-8 200,-24 216,-48 224,-80 216,-112 200,-136 176,-152 152,-160 8,-160"/>
+    </object>
+    <object id="4447" template="enemies/FlyLeftBackground.tx" gid="507" x="16" y="2848" width="32" height="32" rotation="0"/>
+    <object id="4448" template="enemies/PathPoint.tx" gid="0" x="-24" y="2796" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4449" template="enemies/PathPoint.tx" gid="0" x="-40" y="2812" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4450" template="enemies/PathPoint.tx" gid="0" x="-32" y="2812" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4451" template="enemies/PathPoint.tx" gid="0" x="-40" y="2812" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4452" template="enemies/PathPoint.tx" gid="0" x="120" y="2848" rotation="0">
+     <properties>
+      <property name="subscript">faceSpriteX(self, 1)
+enterForeground(self)
+self.speed = slowspeed or 2
+setShooting(self, shootAtPlayer, 3, 2)</property>
+     </properties>
+     <point/>
+    </object>
+    <object id="4453" template="enemies/PathPoint.tx" gid="0" x="144" y="2696" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4454" template="enemies/PathPoint.tx" gid="0" x="184" y="2736" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4455" template="enemies/PathPoint.tx" gid="0" x="192" y="2768" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4456" template="enemies/PathPoint.tx" gid="0" x="168" y="2824" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4457" template="enemies/PathPoint.tx" gid="0" x="16" y="2848" rotation="0">
+     <properties>
+      <property name="subscript">enterBackground(self)
+self.speed = fastspeed or 3</property>
+     </properties>
+     <point/>
+    </object>
+    <object id="4472" template="enemies/PathPoint.tx" gid="0" x="120" y="2688" rotation="0">
+     <properties>
+      <property name="subscript" value="self.speed = fastspeed or 3"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4458" template="triggers/SpawnCharacters.tx" gid="0" x="280" y="2676" rotation="0">
+     <point/>
+    </object>
+   </objectgroup>
+   <objectgroup id="404" name="room6fly4">
+    <object id="4459" type="Path" x="288" y="2688">
+     <polyline points="-48,0 -152,0 -176,8 -200,24 -216,48 -224,80 -216,112 -200,136 -176,152 -152,160 -8,160"/>
+    </object>
+    <object id="4460" template="enemies/FlyLeftBackground.tx" gid="2147484155" x="240" y="2688" width="32" height="32" rotation="0"/>
+    <object id="4461" template="enemies/PathPoint.tx" gid="0" x="280" y="2740" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4462" template="enemies/PathPoint.tx" gid="0" x="296" y="2724" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4463" template="enemies/PathPoint.tx" gid="0" x="288" y="2724" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4464" template="enemies/PathPoint.tx" gid="0" x="296" y="2724" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 1, 3)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4465" template="enemies/PathPoint.tx" gid="0" x="136" y="2688" rotation="0">
+     <properties>
+      <property name="subscript">faceSpriteX(self, 1)
+enterForeground(self)
+self.speed = slowspeed or 2
+setShooting(self, shootAtPlayer, 3, 2)</property>
+     </properties>
+     <point/>
+    </object>
+    <object id="4466" template="enemies/PathPoint.tx" gid="0" x="112" y="2840" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4467" template="enemies/PathPoint.tx" gid="0" x="72" y="2800" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4468" template="enemies/PathPoint.tx" gid="0" x="64" y="2768" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4469" template="enemies/PathPoint.tx" gid="0" x="88" y="2712" rotation="0">
+     <properties>
+      <property name="subscript" value="setShooting(self, shootAtPlayer, 3, 2)"/>
+     </properties>
+     <point/>
+    </object>
+    <object id="4470" template="enemies/PathPoint.tx" gid="0" x="240" y="2688" rotation="0">
+     <properties>
+      <property name="subscript">enterBackground(self)
+self.speed = fastspeed or 3</property>
+     </properties>
+     <point/>
+    </object>
+    <object id="4471" template="triggers/SpawnCharacters.tx" gid="0" x="-40" y="2676" rotation="0">
+     <point/>
+    </object>
+    <object id="4473" template="enemies/PathPoint.tx" x="136" y="2848" rotation="0">
+     <properties>
+      <property name="subscript" value="self.speed = fastspeed or 3"/>
+     </properties>
+     <point/>
+    </object>
    </objectgroup>
    <objectgroup id="30" name="room5bigant">
     <properties>
@@ -1080,7 +1372,7 @@ self.speed = fastspeed or 3</property>
    </objectgroup>
    <objectgroup id="41" name="room6bigant">
     <properties>
-     <property name="allenemiesdefeatedbonus" type="int" value="10000"/>
+     <property name="allenemiesdefeatedbonus" type="int" value="25000"/>
      <property name="allenemiesdefeatedbonuswindow" type="int" value="30"/>
     </properties>
     <object id="457" template="enemies/AntBig.tx" x="216" y="2704" rotation="270">
