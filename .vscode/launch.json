@@ -60,6 +60,18 @@
             "args": ["${workspaceFolder}/game", "--debug", "--startpoint", "${input:startpoint}"],
         },
         {
+            "name": "Record",
+            "type": "lua-local",
+            "request": "launch",
+            "env": {
+                "SDL_VIDEODRIVER": "x11"
+            },
+            "program": {
+                "command": "obs-gamecapture"
+            },
+            "args": ["love", "game"]
+        },
+        {
             "name": "Debug Genesis",
             "request": "launch",
             "type": "cppdbg",
