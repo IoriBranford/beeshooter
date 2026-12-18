@@ -1,34 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="1" backgroundcolor="#3a1d04" nextlayerid="7" nextobjectid="24">
+<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="1" backgroundcolor="#3a1d04" nextlayerid="13" nextobjectid="98">
  <tileset firstgid="1" source="../../game/data/tilesets/Beehive.tsx"/>
  <tileset firstgid="481" source="../../game/data/tilesets/BonusLetters.tsx"/>
  <tileset firstgid="486" source="../../game/data/tilesets/Wasp.tsx"/>
  <tileset firstgid="498" source="../../game/data/tilesets/WaspBossPieces.tsx"/>
  <tileset firstgid="502" source="../../game/data/tilesets/WaspBossWings.tsx"/>
  <tileset firstgid="505" source="../../game/data/tilesets/Splats.tsx"/>
+ <tileset firstgid="521" source="../../game/data/tilesets/AntBigParts.tsx"/>
+ <tileset firstgid="523" source="../../game/data/tilesets/BeehiveObjects.tsx"/>
+ <tileset firstgid="540" source="../../game/data/tilesets/Jenny.tsx"/>
+ <tileset firstgid="549" source="../../game/data/tilesets/BonusLetterBack.tsx"/>
+ <tileset firstgid="550" source="tilesets/Trophies.tsx"/>
+ <tileset firstgid="571" source="../../game/data/tilesets/FlyBullet.tsx"/>
  <layer id="2" name="underfloor" width="30" height="20">
   <data encoding="csv">
    <chunk x="0" y="0" width="16" height="16">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,0,83,104,104,104,104,104,104,84,0,0,0,0,0,0,
-0,0,113,134,134,134,134,134,134,114,0,0,0,0,0,0,
-0,0,163,164,164,164,164,164,164,165,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,113,134,134,134,134,134,134,134,134,114,0,0,0,0,0,
-0,83,104,104,104,104,104,104,104,104,84,0,0,0,0,0,
-0,113,134,134,134,134,134,134,134,134,114,0,0,0,0,0,
-0,163,164,164,164,164,164,164,164,164,165,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-133,134,134,134,134,134,134,134,134,134,134,135,0,0,0,0,
-103,104,104,104,104,104,104,104,104,104,104,105,0,0,0,0,
-133,134,134,134,134,134,134,134,134,134,134,135,0,0,0,0,
-225,104,104,104,104,104,104,104,104,104,104,223,0,0,0,0,
-255,224,224,224,224,224,224,224,224,224,224,253,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,83,104,104,104,104,104,104,84,0,0,0,0,0,
+0,0,0,113,134,134,134,134,134,134,114,0,0,0,0,0,
+0,0,0,163,164,164,164,164,164,164,165,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,113,134,134,134,134,134,134,134,134,114,0,0,0,0,
+0,0,83,104,104,104,104,104,104,104,104,84,0,0,0,0,
+0,0,113,134,134,134,134,134,134,134,134,114,0,0,0,0
+</chunk>
+   <chunk x="16" y="0" width="16" height="16">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,133,134,134,135,0,
+0,0,0,0,0,0,0,0,0,0,0,103,104,104,105,0,
+0,0,0,0,0,0,0,0,0,0,0,133,134,134,135,0,
+0,0,0,0,0,0,0,0,0,0,0,103,104,104,105,0,
+0,0,0,0,0,0,0,0,0,0,0,133,134,134,135,0,
+0,0,0,0,0,0,0,0,0,0,0,103,104,104,105,0,
+0,0,0,0,0,0,0,0,0,0,0,228,134,134,226,0,
+0,0,0,0,0,0,0,0,0,0,0,103,104,104,105,0,
+0,0,0,0,0,0,0,0,0,0,0,228,134,134,226,0,
+0,0,0,0,0,0,0,0,0,0,0,103,104,104,105,0,
+0,0,0,0,0,0,0,0,0,0,0,228,134,134,226,0
 </chunk>
    <chunk x="0" y="16" width="16" height="16">
-285,254,254,254,254,254,254,254,254,254,254,283,0,0,0,0,
+0,0,163,164,164,164,164,164,164,164,164,165,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,133,134,134,134,134,134,134,134,134,134,134,135,0,0,0,
+0,103,104,104,104,104,104,104,104,104,104,104,105,0,0,0,
+0,133,134,134,134,134,134,134,134,134,134,134,135,0,0,228,
+0,225,104,104,104,104,104,104,104,104,104,104,223,0,0,258,
+0,255,224,224,224,224,224,224,224,224,224,224,253,0,0,288,
+0,285,254,254,254,254,254,254,254,254,254,254,283,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</chunk>
+   <chunk x="16" y="16" width="16" height="16">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+134,0,0,0,0,134,226,0,0,0,0,0,0,0,0,0,
+227,0,0,0,0,227,256,0,0,0,0,0,0,0,0,0,
+257,0,0,0,0,257,286,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,228,134,134,226,0,0,0,0,0,0,0,0,0,0,0
+</chunk>
+   <chunk x="16" y="32" width="16" height="16">
+0,258,227,227,256,0,0,0,0,0,0,0,0,0,0,0,
+0,288,257,257,286,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
@@ -49,21 +109,75 @@
  <layer id="3" name="floor" width="30" height="20">
   <data encoding="csv">
    <chunk x="0" y="0" width="16" height="16">
-0,0,261,262,262,262,262,262,262,263,0,0,0,0,0,0,
-0,0,43,44,44,44,44,44,44,45,0,0,0,0,0,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,261,0,0,0,0,0,0,0,0,263,0,0,0,0,0,
-0,13,0,0,0,0,0,0,0,0,15,0,0,0,0,0,
-0,43,44,44,44,44,44,44,44,44,45,0,0,0,0,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-261,0,0,0,0,0,0,0,0,0,0,263,0,0,0,0,
-13,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,
-43,44,44,44,44,44,44,44,44,44,44,45,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,261,262,262,262,262,262,262,263,0,0,0,0,0,
+0,0,0,43,44,44,44,44,44,44,45,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,261,0,0,0,0,0,0,0,0,263,0,0,0,0,
+0,0,13,0,0,0,0,0,0,0,0,15,0,0,0,0,
+0,0,43,44,44,44,44,44,44,44,44,45,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,261,0,0,0,0,0,0,0,0,0,0,263,0,0,0
+</chunk>
+   <chunk x="16" y="0" width="16" height="16">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,261,262,262,263,0,
+0,0,0,0,0,0,0,0,0,0,0,43,44,44,45,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,261,263,0,0,0,0,0,0,0,0,0,0,0,0
+</chunk>
+   <chunk x="0" y="16" width="16" height="16">
+0,13,0,0,0,0,0,0,0,0,0,0,15,0,0,0,
+0,43,44,44,44,44,44,44,44,44,44,44,45,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,261,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</chunk>
+   <chunk x="16" y="16" width="16" height="16">
+0,261,14,14,263,0,0,0,0,0,0,0,0,0,0,0,
+261,14,14,14,14,263,0,0,0,0,0,0,0,0,0,0,
+14,14,14,14,14,14,263,0,0,0,0,0,0,0,0,0,
+44,21,14,14,22,44,45,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,
+0,43,44,44,45,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 </chunk>
   </data>
@@ -72,10 +186,28 @@
   <data encoding="csv">
    <chunk x="0" y="0" width="16" height="16">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,0,0,321,322,322,322,322,323,0,0,0,0,0,0,0,
-0,0,0,381,382,382,382,382,383,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,321,322,322,322,322,323,0,0,0,0,0,0,
+0,0,0,0,381,382,382,382,382,383,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</chunk>
+   <chunk x="16" y="0" width="16" height="16">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,321,322,322,323,0,
+0,0,0,0,0,0,0,0,0,0,0,381,382,382,383,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
@@ -90,26 +222,163 @@
 </chunk>
   </data>
  </layer>
+ <objectgroup id="12" name="Solid_Gold">
+  <object id="83" gid="558" x="464" y="68" width="64" height="64"/>
+ </objectgroup>
  <objectgroup id="5" name="Spelling_Bee">
-  <object id="1" gid="481" x="48" y="208" width="16" height="16"/>
-  <object id="2" gid="482" x="64" y="208" width="16" height="16"/>
-  <object id="3" gid="483" x="40" y="224" width="16" height="16"/>
-  <object id="4" gid="484" x="56" y="224" width="16" height="16"/>
-  <object id="5" gid="485" x="72" y="224" width="16" height="16"/>
+  <object id="1" gid="481" x="65" y="320" width="16" height="16"/>
+  <object id="2" gid="482" x="81" y="320" width="16" height="16"/>
+  <object id="3" gid="483" x="57" y="336" width="16" height="16"/>
+  <object id="4" gid="484" x="73" y="336" width="16" height="16"/>
+  <object id="5" gid="485" x="89" y="336" width="16" height="16"/>
  </objectgroup>
  <objectgroup draworder="index" id="6" name="Queen_of_the_Skies">
-  <object id="15" gid="505" x="108" y="364" width="24" height="24" opacity="0.1"/>
-  <object id="16" gid="519" x="140" y="380" width="24" height="24" opacity="0.1"/>
-  <object id="17" gid="520" x="72" y="408" width="24" height="24" opacity="0.1"/>
-  <object id="21" gid="505" x="132" y="380" width="24" height="24" opacity="0.1"/>
-  <object id="19" gid="510" x="104" y="368" width="24" height="24" opacity="0.1"/>
-  <object id="20" gid="513" x="64" y="408" width="24" height="24" opacity="0.1"/>
-  <object id="7" name="body" gid="501" x="116" y="380" width="32" height="32"/>
-  <object id="8" gid="500" x="148" y="388" width="32" height="32"/>
-  <object id="9" gid="499" x="76" y="392" width="32" height="32"/>
-  <object id="10" gid="498" x="76" y="428" width="32" height="32"/>
-  <object id="11" gid="502" x="84" y="348" width="64" height="64"/>
-  <object id="22" gid="512" x="92" y="388" width="24" height="24" opacity="0.1"/>
-  <object id="23" gid="520" x="84" y="380" width="24" height="24" opacity="0.1"/>
+  <object id="15" gid="505" x="48" y="432" width="24" height="24" opacity="0.1"/>
+  <object id="16" gid="519" x="100" y="432" width="24" height="24" opacity="0.1"/>
+  <object id="17" gid="520" x="48" y="480" width="24" height="24" opacity="0.1"/>
+  <object id="21" gid="505" x="88" y="440" width="24" height="24" opacity="0.1"/>
+  <object id="19" gid="510" x="60" y="432" width="24" height="24" opacity="0.1"/>
+  <object id="20" gid="513" x="36" y="480" width="24" height="24" opacity="0.1"/>
+  <object id="7" name="body" gid="501" x="72" y="448" width="32" height="32"/>
+  <object id="8" gid="500" x="112" y="428" width="32" height="32"/>
+  <object id="9" gid="499" x="44" y="464" width="32" height="32"/>
+  <object id="10" gid="498" x="56" y="496" width="32" height="32"/>
+  <object id="11" gid="502" x="36" y="420" width="64" height="64"/>
+  <object id="22" gid="512" x="60" y="460" width="24" height="24" opacity="0.1"/>
+  <object id="23" gid="520" x="52" y="452" width="24" height="24" opacity="0.1"/>
+ </objectgroup>
+ <objectgroup id="7" name="Double_Killer">
+  <object id="24" gid="2147484169" x="436" y="456" width="24" height="24"/>
+  <object id="25" gid="521" x="464" y="436" width="24" height="24"/>
+  <object id="28" gid="520" x="444" y="440" width="24" height="24" opacity="0.1"/>
+  <object id="29" gid="513" x="452" y="440" width="24" height="24" opacity="0.1"/>
+  <object id="26" gid="519" x="444" y="460" width="24" height="24" opacity="0.1"/>
+  <object id="27" gid="505" x="452" y="464" width="24" height="24" opacity="0.1"/>
+ </objectgroup>
+ <objectgroup id="8" name="Honey_Hungry">
+  <object id="30" gid="524" x="97" y="108" width="16" height="32"/>
+  <object id="31" gid="524" x="113" y="108" width="16" height="32"/>
+  <object id="32" gid="524" x="129" y="108" width="16" height="32"/>
+  <object id="33" gid="524" x="89" y="120" width="16" height="32"/>
+  <object id="34" gid="524" x="105" y="120" width="16" height="32"/>
+  <object id="35" gid="524" x="121" y="120" width="16" height="32"/>
+  <object id="36" gid="524" x="137" y="120" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup id="9" name="Buzz_In">
+  <object id="37" gid="540" x="304" y="236" width="32" height="32"/>
+  <object id="38" gid="527" x="304" y="220" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup draworder="index" id="10" name="Half_Million">
+  <object id="51" gid="549" x="89" y="224" width="16" height="16"/>
+  <object id="52" gid="549" x="73" y="224" width="16" height="16"/>
+  <object id="53" gid="549" x="97" y="240" width="16" height="16"/>
+  <object id="54" gid="549" x="89" y="256" width="16" height="16"/>
+  <object id="55" gid="549" x="73" y="256" width="16" height="16"/>
+  <object id="56" gid="549" x="65" y="240" width="16" height="16"/>
+  <object id="50" x="65" y="217" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">5</text>
+  </object>
+  <object id="69" x="66" y="216" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">5</text>
+  </object>
+  <object id="75" x="65" y="215" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">5</text>
+  </object>
+  <object id="81" x="64" y="216" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">5</text>
+  </object>
+  <object id="49" x="81" y="217" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="68" x="82" y="216" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="74" x="81" y="215" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="80" x="80" y="216" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="48" x="89" y="233" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="67" x="90" y="232" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="73" x="89" y="231" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="79" x="88" y="232" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="46" x="81" y="249" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="66" x="82" y="248" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="72" x="81" y="247" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="78" x="80" y="248" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="45" x="65" y="249" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="65" x="66" y="248" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="71" x="65" y="247" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="77" x="64" y="248" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="47" x="57" y="233" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="64" x="58" y="232" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="70" x="57" y="231" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="76" x="56" y="232" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" halign="center" valign="center">0</text>
+  </object>
+  <object id="39" x="65" y="216" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">5</text>
+  </object>
+  <object id="40" x="81" y="216" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">0</text>
+  </object>
+  <object id="41" x="89" y="232" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">0</text>
+  </object>
+  <object id="42" x="81" y="248" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">0</text>
+  </object>
+  <object id="43" x="65" y="248" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">0</text>
+  </object>
+  <object id="44" x="57" y="232" width="16" height="16">
+   <text fontfamily="Press Start 2P" pixelsize="8" wrap="1" color="#ffffff" halign="center" valign="center">0</text>
+  </object>
+ </objectgroup>
+ <objectgroup id="11" name="Not_a_Prick">
+  <object id="82" gid="548" x="304" y="144" width="32" height="32"/>
+  <object id="85" gid="572" x="316" y="164" width="16" height="8" rotation="30"/>
+  <object id="94" gid="572" x="288" y="120" width="16" height="8" rotation="210"/>
+  <object id="93" gid="572" x="324" y="128" width="16" height="8" rotation="300"/>
+  <object id="88" gid="572" x="304" y="116" width="16" height="8" rotation="120"/>
+  <object id="86" gid="572" x="296" y="152" width="16" height="8" rotation="30"/>
+  <object id="95" gid="572" x="308" y="132" width="16" height="8" rotation="210"/>
+  <object id="91" gid="572" x="312" y="148" width="16" height="8" rotation="300"/>
+  <object id="89" gid="572" x="292" y="136" width="16" height="8" rotation="120"/>
+  <object id="87" gid="572" x="276" y="140" width="16" height="8" rotation="30"/>
+  <object id="96" gid="572" x="328" y="144" width="16" height="8" rotation="210"/>
+  <object id="92" gid="572" x="300" y="168" width="16" height="8" rotation="300"/>
+  <object id="90" gid="572" x="280" y="156" width="16" height="8" rotation="120"/>
  </objectgroup>
 </map>
