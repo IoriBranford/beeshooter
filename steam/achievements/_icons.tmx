@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="1" backgroundcolor="#3a1d04" nextlayerid="13" nextobjectid="98">
+<map version="1.11" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="1" backgroundcolor="#3a1d04" nextlayerid="16" nextobjectid="114">
  <tileset firstgid="1" source="../../game/data/tilesets/Beehive.tsx"/>
  <tileset firstgid="481" source="../../game/data/tilesets/BonusLetters.tsx"/>
  <tileset firstgid="486" source="../../game/data/tilesets/Wasp.tsx"/>
@@ -12,6 +12,8 @@
  <tileset firstgid="549" source="../../game/data/tilesets/BonusLetterBack.tsx"/>
  <tileset firstgid="550" source="tilesets/Trophies.tsx"/>
  <tileset firstgid="571" source="../../game/data/tilesets/FlyBullet.tsx"/>
+ <tileset firstgid="573" source="tilesets/HourHand.tsx"/>
+ <tileset firstgid="585" source="tilesets/MinuteHand.tsx"/>
  <layer id="2" name="underfloor" width="30" height="20">
   <data encoding="csv">
    <chunk x="0" y="0" width="16" height="16">
@@ -381,4 +383,26 @@
   <object id="92" gid="572" x="300" y="168" width="16" height="8" rotation="300"/>
   <object id="90" gid="572" x="280" y="156" width="16" height="8" rotation="120"/>
  </objectgroup>
+ <group id="13" name="Just_In_Time">
+  <imagelayer id="14" name="ClockFace">
+   <image source="tilesets/ClockFace.ase" width="128" height="128"/>
+  </imagelayer>
+  <objectgroup draworder="index" id="15" name="hands">
+   <object id="99" gid="574" x="64" y="64" width="128" height="128"/>
+   <object id="98" gid="585" x="64" y="64" width="128" height="128"/>
+   <object id="101" gid="2147484153" x="96" y="48" width="24" height="24" opacity="0.75"/>
+   <object id="102" gid="2147484167" x="88" y="60" width="24" height="24" opacity="0.72"/>
+   <object id="103" gid="2147484168" x="48" y="132" width="24" height="24" opacity="0.75"/>
+   <object id="104" gid="2147484153" x="52" y="112" width="24" height="24" opacity="0.72"/>
+   <object id="105" gid="2147484158" x="76" y="40" width="24" height="24" opacity="0.75"/>
+   <object id="106" gid="2147484161" x="64" y="108" width="24" height="24" opacity="0.75"/>
+   <object id="107" name="body" gid="2147484149" x="104" y="64" width="32" height="32"/>
+   <object id="108" gid="2147484148" x="68" y="32" width="32" height="32"/>
+   <object id="109" gid="2147484147" x="124" y="72" width="32" height="32"/>
+   <object id="110" gid="2147484146" x="120" y="96" width="32" height="32"/>
+   <object id="111" gid="2147484150" x="132" y="44" width="64" height="64"/>
+   <object id="112" gid="2147484160" x="36" y="132" width="24" height="24" opacity="0.75"/>
+   <object id="113" gid="2147484168" x="40" y="128" width="24" height="24" opacity="0.75"/>
+  </objectgroup>
+ </group>
 </map>
