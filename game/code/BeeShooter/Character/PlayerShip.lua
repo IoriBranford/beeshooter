@@ -271,7 +271,7 @@ function PlayerShip:win()
     local Account = require "System.Account"
     print("Buzz_In", Account.achieve("Buzz_In"))
     if not self.tookdamage then
-        print("No_Damage", Account.achieve("No_Damage"))
+        print("Not_a_Prick", Account.achieve("Not_a_Prick"))
     end
     if Stage.Stats.flyerskilled >= Stage.Stats.flyersspawned then
         print("Queen_of_the_Skies", Account.achieve("Queen_of_the_Skies"))
