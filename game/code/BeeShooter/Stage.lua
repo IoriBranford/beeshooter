@@ -12,6 +12,7 @@ local CharacterGroup        = require "BeeShooter.Character.Group"
 local Z                     = require "BeeShooter.Z"
 local HC                    = require "HC"
 local Stats                 = require "Data.Stats"
+local tablex                = require "pl.tablex"
 local PlayerShip
 
 local t_sort = table.sort
@@ -186,7 +187,9 @@ function Stage.init(startpoint)
         stage.spawns = nil
         if stagespawns then
             for _, stagespawn in ipairs(stagespawns) do
-                readMapObjectLayer(stagespawn)
+                if stagespawn.visible then
+                    readMapObjectLayer(stagespawn)
+                end
             end
             local startspawn = startpoint and stagespawns[startpoint]
             if startspawn and startspawn.triggers then
